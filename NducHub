@@ -1,0 +1,3796 @@
+-- ts file was generated at discord.gg/25ms
+
+if not isfolder('OmgHub') then
+    makefolder('OmgHub')
+end
+if isfile('OmgHub/SaveKey.txt') then
+    SaveKeyCheck = readfile('OmgHub/SaveKey.txt')
+else
+    writefile('OmgHub/SaveKey.txt', '')
+
+    SaveKeyCheck = 'None'
+end
+
+local _TweenService = game:GetService('TweenService')
+
+game:GetService('RunService')
+game:GetService('HttpService')
+game:GetService('UserInputService')
+game:GetService('ContentProvider')
+game:GetService('CoreGui')
+
+local u2 = game:GetService('Players').LocalPlayer:GetMouse()
+
+local function u5(p3)
+    spawn(function()
+        local _ImageLabel = Instance.new('ImageLabel')
+
+        _ImageLabel.Name = 'Ripple'
+        _ImageLabel.Parent = p3
+        _ImageLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+        _ImageLabel.BackgroundTransparency = 1
+        _ImageLabel.ZIndex = 8
+        _ImageLabel.Image = 'rbxassetid://88161224206829'
+        _ImageLabel.ImageTransparency = 0.5
+        _ImageLabel.ScaleType = Enum.ScaleType.Fit
+        _ImageLabel.Position = UDim2.new((u2.X - _ImageLabel.AbsolutePosition.X) / p3.AbsoluteSize.X, 0, (u2.Y - _ImageLabel.AbsolutePosition.Y) / p3.AbsoluteSize.Y, 0)
+
+        _TweenService:Create(_ImageLabel, TweenInfo.new(1.25, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), {
+            Position = UDim2.new(-5.5, 0, -15, 0),
+            Size = UDim2.new(0, 110, 0, 32),
+        }):Play()
+        wait(0.75)
+        _TweenService:Create(_ImageLabel, TweenInfo.new(1, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), {ImageTransparency = 1}):Play()
+        wait(0.75)
+        _ImageLabel:Destroy()
+    end)
+end
+
+local u6 = loadstring(game:HttpGet('https://raw.githubusercontent.com/Panda-Repositories/PandaKS_Libraries/main/library/LuaLib/ROBLOX/PandaBetaLib.lua'))()
+
+print(u6)
+
+local v7 = loadstring(game:HttpGet('https://raw.githubusercontent.com/Omgshit/Scripts/refs/heads/main/User'))()
+local v8, v9, v10 = pairs(v7)
+local u11 = 'omg190'
+local v12 = not u6
+
+while true do
+    local v13, v14 = v8(v9, v10)
+
+    if v13 == nil then
+        break
+    end
+
+    v10 = v13
+
+    if v14 == game.Players.LocalPlayer.Name then
+        v12 = true
+    end
+end
+
+local v15 = loadstring(game:HttpGet('https://raw.githubusercontent.com/Omgshit/Scripts/refs/heads/main/Keyless'))()
+local v16, v17, v18 = pairs(v15)
+
+while true do
+    local v19, v20 = v16(v17, v18)
+
+    if v19 == nil then
+        break
+    end
+
+    v18 = v19
+
+    if v20 == true then
+        v12 = true
+    end
+end
+
+if u6 then
+    local v21, _ = pcall(function()
+        return u6:GetKey(u11)
+    end)
+
+    print('-------] OMG Hub Key Loaded [-------')
+    warn('-------] Send Error Code After this massage [-------')
+
+    if not v21 then
+        print(']------- OMG Hub Loaded ... -------[')
+        print('Failed to retrieve AuthLink. PandaAuth Error, OMG is Keyless!!')
+        print('---------------------------------------')
+
+        v12 = true
+    end
+else
+    print('-------] OMG Hub Loaded [-------')
+    print('PandaAuth Error, OMG Hub is Keyless!!')
+    print('------------------------------------')
+    warn(']-------OMG Hub is Keyless!!-------[')
+
+    v12 = true
+end
+if _G.DebugScript or v12 then
+    KeySuccess = true
+
+    warn(']-------OMG : Enable Keyless Mode by Admin!!-------[')
+else
+    KeySuccess = false
+
+    warn(']-------OMG : Waiting Checking Key!!-------[')
+
+    if u6:ValidateKey(u11, SaveKeyCheck) then
+        KeySuccess = true
+    else
+        if game.CoreGui:FindFirstChild('HolyScript') then
+            game.CoreGui:FindFirstChild('HolyScript'):Destroy()
+        end
+        if game.CoreGui:FindFirstChild('KeySystemGui') then
+            game.CoreGui:FindFirstChild('KeySystemGui'):Destroy()
+        end
+
+        game:GetService('UserInputService')
+        game:GetService('TweenService')
+        game:GetService('RunService')
+        game:GetService('Players').LocalPlayer:GetMouse()
+
+        local _ScreenGui = Instance.new('ScreenGui')
+        local _Frame = Instance.new('Frame')
+        local _UICorner = Instance.new('UICorner')
+        local _TextLabel = Instance.new('TextLabel')
+        local _TextButton = Instance.new('TextButton')
+        local _UICorner2 = Instance.new('UICorner')
+        local _UIGradient = Instance.new('UIGradient')
+        local _UIGradient2 = Instance.new('UIGradient')
+        local _TextButton2 = Instance.new('TextButton')
+        local _UICorner3 = Instance.new('UICorner')
+        local _UIGradient3 = Instance.new('UIGradient')
+        local _ImageButton = Instance.new('ImageButton')
+        local _TextBox = Instance.new('TextBox')
+        local _TextLabel2 = Instance.new('TextLabel')
+        local _UICorner4 = Instance.new('UICorner')
+        local _ImageButton2 = Instance.new('ImageButton')
+        local _UICorner5 = Instance.new('UICorner')
+
+        Instance.new('TextButton')
+        Instance.new('UICorner')
+        Instance.new('UIGradient')
+        Instance.new('UIGradient')
+
+        _ScreenGui.Name = 'KeySystemGui'
+        _ScreenGui.Parent = game.CoreGui
+        _ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+        _Frame.Name = 'Main'
+        _Frame.Parent = _ScreenGui
+        _Frame.BackgroundColor3 = Color3.fromRGB(24, 24, 24)
+        _Frame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+        _Frame.BorderSizePixel = 0
+        _Frame.Position = UDim2.new(0.5, -175, 0.5, -62)
+        _Frame.Size = UDim2.new(0, 350, 0, 125)
+        _UICorner.CornerRadius = UDim.new(0, 6)
+        _UICorner.Parent = _Frame
+        _TextLabel.Parent = _Frame
+        _TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+        _TextLabel.BackgroundTransparency = 1
+        _TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+        _TextLabel.BorderSizePixel = 0
+        _TextLabel.Position = UDim2.new(0.121428572, 0, 0, 4)
+        _TextLabel.Size = UDim2.new(0, 113, 0, 36)
+        _TextLabel.Font = Enum.Font.SourceSansBold
+        _TextLabel.RichText = true
+        _TextLabel.Text = 'OMG Hub | Key System\n<font size="14">Discord: omg190</font>'
+        _TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+        _TextLabel.TextSize = 18
+        _TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+        _TextButton.Parent = _Frame
+        _TextButton.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+        _TextButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+        _TextButton.BorderSizePixel = 0
+        _TextButton.Position = UDim2.new(0.05, 0, 0.751999974, 0)
+        _TextButton.Size = UDim2.new(0, 113, 0, 25)
+        _TextButton.ClipsDescendants = true
+        _TextButton.Font = Enum.Font.SourceSansBold
+        _TextButton.Text = 'Copy Link Key'
+        _TextButton.TextColor3 = Color3.fromRGB(0, 0, 0)
+        _TextButton.TextSize = 16
+        _TextButton.TextWrapped = true
+        _UICorner2.CornerRadius = UDim.new(0, 6)
+        _UICorner2.Parent = _TextButton
+        _UIGradient.Color = ColorSequence.new({
+            ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 97, 255)),
+            ColorSequenceKeypoint.new(1, Color3.fromRGB(96, 239, 255)),
+        })
+        _UIGradient.Parent = _TextButton
+        _UIGradient2.Color = ColorSequence.new({
+            ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 97, 255)),
+            ColorSequenceKeypoint.new(1, Color3.fromRGB(96, 239, 255)),
+        })
+        _UIGradient2.Parent = _TextButton
+        _TextButton2.Parent = _Frame
+        _TextButton2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+        _TextButton2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+        _TextButton2.BorderSizePixel = 0
+        _TextButton2.Position = UDim2.new(0.6, 0, 0.751999974, 0)
+        _TextButton2.Size = UDim2.new(0, 115, 0, 25)
+        _TextButton2.Font = Enum.Font.SourceSansBold
+        _TextButton2.Text = 'Copy Discord Link'
+        _TextButton2.ClipsDescendants = true
+        _TextButton2.TextColor3 = Color3.fromRGB(0, 0, 0)
+        _TextButton2.TextSize = 16
+        _UICorner3.CornerRadius = UDim.new(0, 6)
+        _UICorner3.Parent = _TextButton2
+        _UIGradient3.Color = ColorSequence.new({
+            ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 97, 255)),
+            ColorSequenceKeypoint.new(1, Color3.fromRGB(96, 239, 255)),
+        })
+        _UIGradient3.Parent = _TextButton2
+        _ImageButton.Name = 'lock'
+        _ImageButton.Parent = _Frame
+        _ImageButton.BackgroundTransparency = 1
+        _ImageButton.Position = UDim2.new(0.0285714287, 0, 0.115999997, 0)
+        _ImageButton.Size = UDim2.new(0, 25, 0, 25)
+        _ImageButton.ZIndex = 2
+        _ImageButton.Image = 'rbxassetid://88161224206829'
+        _ImageButton.ImageRectOffset = Vector2.new(4, 684)
+        _ImageButton.ImageRectSize = Vector2.new(36, 36)
+        _TextBox.Parent = _Frame
+        _TextBox.BackgroundColor3 = Color3.fromRGB(40, 40, 40)
+        _TextBox.BorderColor3 = Color3.fromRGB(0, 0, 0)
+        _TextBox.BorderSizePixel = 0
+        _TextBox.Position = UDim2.new(0.0285714287, 0, 0.416000009, 0)
+        _TextBox.Size = UDim2.new(0, 295, 0, 35)
+        _TextBox.Font = Enum.Font.SourceSans
+        _TextBox.PlaceholderText = "insert key (if you can't copy just join discord)"
+        _TextBox.Text = ''
+        _TextBox.TextColor3 = Color3.fromRGB(255, 255, 255)
+        _TextBox.TextSize = 16
+        _TextBox.ClipsDescendants = true
+        _UICorner4.CornerRadius = UDim.new(0, 6)
+        _UICorner4.Parent = _TextBox
+        _TextLabel2.Parent = _Frame
+        _TextLabel2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+        _TextLabel2.BackgroundTransparency = 1
+        _TextLabel2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+        _TextLabel2.BorderSizePixel = 0
+        _TextLabel2.Position = UDim2.new(0.0285714287, 0, 0.416000009, 0)
+        _TextLabel2.Size = UDim2.new(0, 295, 0, 35)
+        _TextLabel2.Font = Enum.Font.SourceSansBold
+        _TextLabel2.RichText = true
+        _TextLabel2.Text = ''
+        _TextLabel2.TextColor3 = Color3.fromRGB(255, 255, 255)
+        _TextLabel2.TextSize = 16
+        _TextLabel2.TextXAlignment = Enum.TextXAlignment.Left
+        _ImageButton2.Parent = _Frame
+        _ImageButton2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+        _ImageButton2.BackgroundTransparency = 0.75
+        _ImageButton2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+        _ImageButton2.BorderSizePixel = 0
+        _ImageButton2.Position = UDim2.new(0.885714293, 0, 0.432000011, 0)
+        _ImageButton2.Size = UDim2.new(0, 32, 0, 32)
+        _ImageButton2.Image = 'rbxassetid://88161224206829'
+        _ImageButton2.ImageRectOffset = Vector2.new(84, 204)
+        _ImageButton2.ImageRectSize = Vector2.new(40, 40)
+        _UICorner5.CornerRadius = UDim.new(0, 6)
+        _UICorner5.Parent = _ImageButton2
+
+        _TextButton.MouseButton1Down:Connect(function()
+            u5(_TextButton)
+
+            _TextButton.Text = 'Copy Link Success'
+
+            local v39 = u6
+
+            setclipboard(v39:GetKey(u11))
+            delay(0.5, function()
+                _TextButton.Text = 'Copy Link Key'
+            end)
+        end)
+        _TextButton2.MouseButton1Down:Connect(function()
+            u5(_TextButton2)
+
+            _TextButton2.Text = 'Copy Link Success'
+
+            setclipboard('https://discord.gg/OMGHub')
+            delay(0.5, function()
+                _TextButton2.Text = 'Copy Link Discord'
+            end)
+        end)
+        _ImageButton2.MouseButton1Click:Connect(function()
+            if u6:ValidateKey(u11, _TextBox.Text) then
+                _TextBox.Visible = false
+
+                if isfile('OmgHub/SaveKey.txt') then
+                    writefile('OmgHub/SaveKey.txt', _TextBox.Text)
+                else
+                    writefile('OmgHub/SaveKey.txt', _TextBox.Text)
+                end
+
+                _TextLabel2.Text = 'Correct key'
+
+                wait(0.75)
+
+                KeySuccess = true
+            else
+                _TextBox.Visible = false
+                _TextLabel2.Text = 'Invalid key'
+
+                wait(0.75)
+
+                _TextLabel2.Text = ''
+                _TextBox.Visible = true
+                KeySuccess = false
+            end
+        end)
+    end
+end
+
+while wait() and not KeySuccess do end
+
+if game.CoreGui:FindFirstChild('KeySystemGui') then
+    game.CoreGui:FindFirstChild('KeySystemGui'):Destroy()
+end
+
+_G.Settings = {
+    Main = {
+        SelectMob = '',
+        SelectBoss = '',
+        AutoFarm = false,
+        AutoFarmMob = false,
+        AutoFarmBoss = false,
+        PassiveTree = false,
+        Minion = false,
+        AutoCandy1 = false,
+        AutoCandy2 = false,
+        AutoCandy3 = false,
+        ChestMinion = false,
+        FarmNear = false,
+    },
+    Teleport = {
+        AutoStat = false,
+        SelectStat = 'Melee',
+        SelectNPC = '',
+    },
+    Boss = {
+        AutoLord = false,
+        AutoMonster = false,
+        AutoJack = false,
+        AutoOden = false,
+        AutoBigmom = false,
+        AutoSeaBeast = false,
+        AutoHydraKing = false,
+        AutoGhost = false,
+        AutoLordSaber = false,
+        AutoBushido = false,
+        AutoSkullKing = false,
+        AutoChaos = false,
+        AutoDeepSea = false,
+        AutoInferno = false,
+        AutoAbyss = false,
+        AutoDragon = false,
+    },
+    Raid = {
+        RaidFarm = false,
+        SafeMode = false,
+    },
+    Shop = {
+        TPFruit = false,
+        AutoStore = false,
+        AutoBuy = false,
+        BuyFruitInShop = '',
+        SelectHaki = 'Arc',
+        RamdomFruit = false,
+        BuyChest = false,
+        SelectKey = 'Copper Key',
+        SelectOpen = 'Open1',
+    },
+    Config = {
+        SelectWeapon = 'Melee',
+        SelectMethod = 'Upper',
+        DistanceMon = 8,
+        AutoSkill = true,
+        SelectSkill = 'Z',
+        BusoHaki = true,
+        BringMob = true,
+        KenHaki = false,
+    },
+}
+
+local _Name = game:GetService('MarketplaceService'):GetProductInfo(game.PlaceId).Name
+
+function LoadSettings()
+    if readfile and (writefile and (isfile and isfolder)) then
+        if not isfolder('ELGATO HUB') then
+            makefolder('ELGATO HUB')
+        end
+        if not isfolder('ELGATO HUB/' .. _Name .. '/') then
+            makefolder('ELGATO HUB/' .. _Name .. '/')
+        end
+        if isfile('ELGATO HUB/' .. _Name .. '/' .. game.Players.LocalPlayer.Name .. '.json') then
+            local v41 = game:GetService('HttpService'):JSONDecode(readfile('ELGATO HUB/' .. _Name .. '/' .. game.Players.LocalPlayer.Name .. '.json'))
+            local v42, v43, v44 = pairs(v41)
+
+            while true do
+                local v45
+
+                v44, v45 = v42(v43, v44)
+
+                if v44 == nil then
+                    break
+                end
+
+                _G.Settings[v44] = v45
+            end
+        else
+            writefile('ELGATO HUB/' .. _Name .. '/' .. game.Players.LocalPlayer.Name .. '.json', game:GetService('HttpService'):JSONEncode(_G.Settings))
+        end
+    else
+        local _ = warn
+    end
+end
+
+LoadSettings()
+
+function SaveSettings()
+    if readfile and (writefile and (isfile and isfolder)) then
+        if isfile('ELGATO HUB/' .. _Name .. '/' .. game.Players.LocalPlayer.Name .. '.json') then
+            game:GetService('HttpService'):JSONDecode(readfile('ELGATO HUB/' .. _Name .. '/' .. game.Players.LocalPlayer.Name .. '.json'))
+
+            local v46, v47, v48 = pairs(_G.Settings)
+            local v49 = {}
+
+            while true do
+                local v50
+
+                v48, v50 = v46(v47, v48)
+
+                if v48 == nil then
+                    break
+                end
+
+                v49[v48] = v50
+            end
+
+            writefile('ELGATO HUB/' .. _Name .. '/' .. game.Players.LocalPlayer.Name .. '.json', game:GetService('HttpService'):JSONEncode(v49))
+        else
+            LoadSettings()
+        end
+    else
+        local _ = warn
+    end
+end
+
+local u51 = game.PlaceId == 4520749081
+local u52 = game.PlaceId == 6381829480
+local u53 = game.PlaceId == 15759515082
+local v54 = game.PlaceId == 5931540094
+local _ = game.Players.LocalPlayer.PlayerStats
+
+function CheckLv()
+    MyLevel = game.Players.LocalPlayer.PlayerStats.lvl.Value
+
+    if u51 then
+        if MyLevel == 1 or MyLevel <= 9 then
+            Mon = 'Soldier [Lv. 1]'
+            NameQuest = 'Kill 4 Soldiers'
+        elseif MyLevel == 10 or MyLevel <= 19 then
+            Mon = 'Clown Pirate [Lv. 10]'
+            NameQuest = 'Kill 5 Clown Pirates'
+        elseif MyLevel == 20 or MyLevel <= 29 then
+            Mon = 'Smoky [Lv. 20]'
+            NameQuest = 'Kill 1 Smoky'
+        elseif MyLevel == 30 or MyLevel <= 49 then
+            Mon = 'Tashi [Lv. 30]'
+            NameQuest = 'Kill 1 Tashi'
+        elseif MyLevel == 50 or MyLevel <= 74 then
+            Mon = 'Clown Swordman [Lv. 50]'
+            NameQuest = 'Kill 6 Clown Swordman'
+        elseif MyLevel == 75 or MyLevel <= 99 then
+            Mon = 'The Clown [Lv. 75]'
+            NameQuest = 'Kill 1 The Clown'
+        elseif MyLevel == 100 or MyLevel <= 119 then
+            Mon = 'Commander [Lv. 100]'
+            NameQuest = 'Kill 4 Commander'
+        elseif MyLevel == 120 or MyLevel <= 144 then
+            Mon = 'Captain [Lv. 120]'
+            NameQuest = 'Kill 1 Captain'
+        elseif MyLevel == 145 or MyLevel <= 179 then
+            Mon = 'The Barbaric [Lv. 145]'
+            NameQuest = 'Kill 1 The Barbaric'
+        elseif MyLevel == 180 or MyLevel <= 199 then
+            Mon = 'Fighter Fishman [Lv. 180]'
+            NameQuest = 'Kill 4 Fighter Fishmans'
+        elseif MyLevel == 200 or MyLevel <= 229 then
+            Mon = 'Karate Fishman [Lv. 200]'
+            NameQuest = 'Kill 1 Karate Fishman'
+        elseif MyLevel == 230 or MyLevel <= 249 then
+            Mon = 'Shark Man [Lv. 230]'
+            NameQuest = 'Kill 1 Shark Man'
+        elseif MyLevel == 250 or MyLevel <= 299 then
+            Mon = 'Trainer Chef [Lv. 250]'
+            NameQuest = 'Kill 4 Trainer Chef'
+        elseif MyLevel == 300 or MyLevel <= 349 then
+            Mon = 'Dark Leg [Lv. 300]'
+            NameQuest = 'Kill 1 Dark Leg'
+        elseif MyLevel == 350 or MyLevel <= 399 then
+            Mon = 'Dory [Lv. 350]'
+            NameQuest = 'Kill 1 Dory'
+        elseif MyLevel == 400 or MyLevel <= 449 then
+            Mon = 'Snow Soldier [Lv. 400]'
+            NameQuest = 'Kill 5 Snow Soldier'
+        elseif MyLevel == 450 or MyLevel <= 499 then
+            Mon = 'King Snow [Lv. 450]'
+            NameQuest = 'Kill 1 King Snow'
+        elseif MyLevel == 500 or MyLevel <= 524 then
+            Mon = 'Little Dear [Lv. 500]'
+            NameQuest = 'Kill 1 Little Dear'
+        elseif MyLevel == 525 or MyLevel <= 574 then
+            Mon = 'Candle Man [Lv. 525]'
+            NameQuest = 'Kill 1 Candle Man'
+        elseif MyLevel == 575 or MyLevel <= 624 then
+            Mon = 'Sand Bandit [Lv. 575]'
+            NameQuest = 'Kill 4 Sand Bandit'
+        elseif MyLevel == 625 or MyLevel <= 674 then
+            Mon = 'Bomb Man [Lv. 625]'
+            NameQuest = 'Kill 1 Bomb Man'
+        elseif MyLevel == 675 or MyLevel <= 724 then
+            Mon = 'Desert Marauder [Lv. 675]'
+            NameQuest = 'Kill 4 Desert Marauder'
+        elseif MyLevel == 725 or MyLevel <= 799 then
+            Mon = 'King of Sand [Lv. 725]'
+            NameQuest = 'Kill 1 King of Sand'
+        elseif MyLevel == 800 or MyLevel <= 849 then
+            Mon = 'Sky Soldier [Lv. 800]'
+            NameQuest = 'Kill 4 Sky Soldier'
+        elseif MyLevel == 850 or MyLevel <= 899 then
+            Mon = 'Ball Man [Lv. 850]'
+            NameQuest = 'Kill 1 Ball Man'
+        elseif MyLevel == 900 or MyLevel <= 949 then
+            Mon = 'Cloud Warrior [Lv. 900]'
+            NameQuest = 'Kill 4 Cloud Warrior'
+        elseif MyLevel == 950 or MyLevel <= 999 then
+            Mon = 'Rumble Man [Lv. 950]'
+            NameQuest = 'Kill 1 Rumble Man'
+        elseif MyLevel == 1000 or MyLevel <= 1049 then
+            Mon = 'Elite Soldier [Lv. 1000]'
+            NameQuest = 'Kill 4 Elite Soldiers'
+        elseif MyLevel == 1050 or MyLevel <= 1099 then
+            Mon = 'High-class Soldier [Lv. 1050]'
+            NameQuest = 'Kill 4 High-class Soldier'
+        elseif MyLevel == 1100 or MyLevel <= 1149 then
+            Mon = 'Leader [Lv. 1100]'
+            NameQuest = 'Kill 1 Leader'
+        elseif MyLevel == 1150 or MyLevel <= 1199 then
+            Mon = 'Pasta [Lv. 1150]'
+            NameQuest = 'Kill 1 Pasta'
+        elseif MyLevel == 1200 or MyLevel <= 1249 then
+            Mon = 'Naval personnel [Lv. 1200]'
+            NameQuest = 'Kill 4 Naval personnel'
+        elseif MyLevel == 1250 or MyLevel <= 1299 then
+            Mon = 'Wolf [Lv. 1250]'
+            NameQuest = 'Kill 1 Wolf'
+        elseif MyLevel == 1300 or MyLevel <= 1349 then
+            Mon = 'Giraffe [Lv. 1300]'
+            NameQuest = 'Kill 1 Giraffe'
+        elseif MyLevel == 1350 or MyLevel <= 1399 then
+            Mon = 'Nautical soldier [Lv. 1350]'
+            NameQuest = 'Kill 4 Nautical soldier'
+        elseif MyLevel == 1400 or MyLevel <= 1449 then
+            Mon = 'Naval soldier [Lv. 1400]'
+            NameQuest = 'Kill 4 Naval soldier'
+        elseif MyLevel == 1450 or MyLevel <= 1499 then
+            Mon = 'Leo [Lv. 1450]'
+            NameQuest = 'Kill 1 Leo'
+        elseif MyLevel == 1500 or MyLevel <= 1549 then
+            Mon = 'Zombie [Lv. 1500]'
+            NameQuest = 'Kill 5 Zombies'
+        elseif MyLevel == 1550 or MyLevel <= 1599 then
+            Mon = 'Elite Zombie [Lv. 1550]'
+            NameQuest = 'Kill 4 Elite Zombies'
+        elseif MyLevel == 1600 or MyLevel <= 1649 then
+            Mon = 'Revenant [Lv. 1600]'
+            NameQuest = 'Kill 4 Revenant'
+        elseif MyLevel == 1650 or MyLevel <= 1699 then
+            Mon = 'Shadow Master [Lv. 1650]'
+            NameQuest = 'Kill 1 Shadow Master'
+        elseif MyLevel == 1700 or MyLevel <= 1749 then
+            Mon = 'New World Pirate [Lv. 1700]'
+            NameQuest = 'Kill 4 New World Pirates'
+        elseif MyLevel == 1750 or MyLevel <= 1799 then
+            Mon = 'Cutlass Pirate [Lv. 1750]'
+            NameQuest = 'Kill 4 Cutlass Pirates'
+        elseif MyLevel == 1800 or MyLevel <= 1849 then
+            Mon = 'Rear Admiral [Lv. 1800]'
+            NameQuest = 'Kill 4 Rear Admirals'
+        elseif MyLevel == 1850 or MyLevel <= 1924 then
+            Mon = 'True Karate Fishman [Lv. 1850]'
+            NameQuest = 'Kill 1 True Karate Fishman'
+        elseif MyLevel == 1925 or MyLevel <= 1999 then
+            Mon = 'Quake Woman [Lv. 1925]'
+            NameQuest = 'Kill 1 Quake Woman'
+        elseif MyLevel == 2000 or MyLevel <= 2049 then
+            Mon = 'Fishman [Lv. 2000]'
+            NameQuest = 'Kill 4 Fishmans'
+        elseif MyLevel == 2050 or MyLevel <= 2099 then
+            Mon = 'Combat Fishman [Lv. 2050]'
+            NameQuest = 'Kill 1 Combat Fishman'
+        elseif MyLevel == 2100 or MyLevel <= 2149 then
+            Mon = 'Sword Fishman [Lv. 2100]'
+            NameQuest = 'Kill 1 Sword Fishman'
+        elseif MyLevel == 2150 or MyLevel <= 2199 then
+            Mon = 'Soldier Fishman [Lv. 2150]'
+            NameQuest = 'Kill 4 Soldier Fishman'
+        elseif MyLevel == 2200 or MyLevel <= 22949 then
+            Mon = 'Seasoned Fishman [Lv. 2200]'
+            NameQuest = 'Kill 1 Seasoned Fishman'
+        end
+    end
+    if u52 then
+        if MyLevel == 2250 or MyLevel <= 2299 then
+            Mon = 'Beast Pirate [Lv. 2250]'
+            NameQuest = 'Kill 4 Beast Pirates'
+        elseif MyLevel == 2300 or MyLevel <= 2349 then
+            Mon = 'Beast Swordman [Lv. 2300]'
+            NameQuest = 'Kill 4 Beast Swordman'
+        elseif MyLevel == 2350 or MyLevel <= 2399 then
+            Mon = 'Gazelle Man [Lv. 2350]'
+            NameQuest = 'Kill 1 Gazelle Man'
+        elseif MyLevel == 2400 or MyLevel <= 2449 then
+            Mon = 'Bandit Beast Pirate [Lv. 2400]'
+            NameQuest = 'Kill 4 Bandit Beast Pirates'
+        elseif MyLevel == 2450 or MyLevel <= 2499 then
+            Mon = 'Powerful Beast Pirate [Lv. 2450]'
+            NameQuest = 'Kill 4 Powerful Beast Pirates'
+        elseif MyLevel == 2500 or MyLevel <= 2549 then
+            Mon = 'Violet Samurai [Lv. 2500]'
+            NameQuest = 'Kill 1 Violet Samurai'
+        elseif MyLevel == 2550 or MyLevel <= 2599 then
+            Mon = 'Duke [Lv. 2550]'
+            NameQuest = 'Kill 1 Duke'
+        elseif MyLevel == 2600 or MyLevel <= 2649 then
+            Mon = 'Magician [Lv. 2600]'
+            NameQuest = 'Kill 1 Magician'
+        elseif MyLevel == 2650 or MyLevel <= 2699 then
+            Mon = 'Kitsune Samurai [Lv. 2650]'
+            NameQuest = 'Kill 1 Kitsune Samurai'
+        elseif MyLevel == 2700 or MyLevel <= 2749 then
+            Mon = 'Elite Beast Pirate [Lv. 2700]'
+            NameQuest = 'Kill 4 Elite Beast Pirates'
+        elseif MyLevel == 2750 or MyLevel <= 2799 then
+            Mon = 'Bear Man [Lv. 2750]'
+            NameQuest = 'Kill 1 Bear Man'
+        elseif MyLevel == 2800 or MyLevel <= 2849 then
+            Mon = 'Bean [Lv. 2800]'
+            NameQuest = 'Kill 1 Bean'
+        elseif MyLevel == 2850 or MyLevel <= 2899 then
+            Mon = 'Meji [Lv. 2850]'
+            NameQuest = 'Kill 1 Meji'
+        elseif MyLevel == 2900 or MyLevel <= 2949 then
+            Mon = 'Petra [Lv. 2900]'
+            NameQuest = 'Kill 1 Petra'
+        elseif MyLevel == 2950 or MyLevel <= 2999 then
+            Mon = 'Kappa [Lv. 2950]'
+            NameQuest = 'Kill 1 Kappa'
+        elseif MyLevel == 3000 or MyLevel <= 3049 then
+            Mon = 'Joey [Lv. 3000]'
+            NameQuest = 'Kill 1 Joey'
+        elseif MyLevel == 3050 or MyLevel <= 3099 then
+            Mon = 'Skull Pirate [Lv. 3050]'
+            NameQuest = 'Kill 4 Skull Pirates'
+        elseif MyLevel == 3100 or MyLevel <= 3149 then
+            Mon = 'Elite Skeleton [Lv. 3100]'
+            NameQuest = 'Kill 1 Elite Skeleton'
+        elseif MyLevel == 3150 or MyLevel <= 3174 then
+            Mon = 'Anubis [Lv. 3150]'
+            NameQuest = 'Kill 1 Anubis'
+        elseif MyLevel == 3175 or MyLevel <= 3189 then
+            Mon = 'Pharaoh [Lv. 3175]'
+            NameQuest = 'Kill 1 Pharaoh'
+        elseif MyLevel == 3190 or MyLevel <= 3199 then
+            Mon = 'Flame User [Lv. 3200]'
+            NameQuest = 'Kill 1 Flame User'
+        elseif MyLevel == 3200 or MyLevel <= 3224 then
+            Mon = 'Chess Soldier [Lv. 3200]'
+            NameQuest = 'Kill 4 Chess Soldiers'
+        elseif MyLevel == 3225 or MyLevel <= 3249 then
+            Mon = 'Sunken Vessel [Lv. 3225]'
+            NameQuest = 'Kill 1 Sunken Vessel'
+        elseif MyLevel == 3250 or MyLevel <= 3274 then
+            Mon = 'Biscuit Man [Lv. 3250]'
+            NameQuest = 'Kill 1 Biscuit Man'
+        elseif MyLevel == 3275 or MyLevel <= 3299 then
+            Mon = 'Dough Master [Lv. 3275]'
+            NameQuest = 'Kill 1 Dough Master'
+        elseif MyLevel == 3300 or MyLevel <= 3324 then
+            Mon = 'Azlan [Lv. 3300]'
+            NameQuest = 'Kill 4 Azlan'
+        elseif MyLevel == 3325 or MyLevel <= 3399 then
+            Mon = 'The Volcano [Lv. 3325]'
+            NameQuest = 'Kill 4 The Volcano'
+        elseif MyLevel == 3400 or MyLevel <= 3424 then
+            Mon = 'Dark Beard Servant [Lv. 3400]'
+            NameQuest = 'Kill 4 Dark Beard Servant'
+        elseif MyLevel == 3425 or MyLevel <= 3449 then
+            Mon = 'Supreme Swordman [Lv. 3425]'
+            NameQuest = 'Kill 1 Supreme Swordman'
+        elseif MyLevel == 3450 or MyLevel <= 3499 then
+            Mon = 'Sally [Lv. 3450]'
+            NameQuest = 'Kill 1 Sally'
+        elseif MyLevel == 3500 or MyLevel <= 3524 then
+            Mon = 'Vice Admiral [Lv. 3500]'
+            NameQuest = 'Kill 5 Vice Admiral'
+        elseif MyLevel == 3525 or MyLevel <= 3549 then
+            Mon = 'Pondere [Lv. 3525]'
+            NameQuest = 'Kill 1 Pondere'
+        elseif MyLevel == 3550 or MyLevel <= 3599 then
+            Mon = 'Hefty [Lv. 3550]'
+            NameQuest = 'Kill 1 Hefty'
+        elseif MyLevel == 3600 or MyLevel <= 3624 then
+            Mon = 'Fiore Gladiator [Lv. 3600]'
+            NameQuest = 'Kill 6 Fiore Gladiator'
+        elseif MyLevel == 3625 or MyLevel <= 3649 then
+            Mon = 'Fiore Fighter [Lv. 3625]'
+            NameQuest = 'Kill 6 Fiore Fighter'
+        elseif MyLevel == 3650 or MyLevel <= 3674 then
+            Mon = 'Fiore Pirate [Lv. 3650]'
+            NameQuest = 'Kill 7 Fiore Pirate'
+        elseif MyLevel == 3675 or MyLevel <= 3699 then
+            Mon = 'Lomeo [Lv. 3675]'
+            NameQuest = 'Kill 1 Lomeo'
+        elseif MyLevel == 3700 or MyLevel <= 3724 then
+            Mon = 'Prince Aria [Lv. 3700]'
+            NameQuest = 'Kill 1 Prince Aria'
+        elseif MyLevel == 3725 or MyLevel <= 3749 then
+            Mon = 'Devastate [Lv. 3725]'
+            NameQuest = 'Kill 1 Devastate'
+        elseif MyLevel == 3750 or MyLevel <= 3774 then
+            Mon = 'Physicus [Lv. 3750]'
+            NameQuest = 'Kill 1 Physicus'
+        elseif MyLevel == 3775 or MyLevel <= 3799 then
+            Mon = 'Floffy [Lv. 3775]'
+            NameQuest = 'Kill 1 Floffy'
+        elseif MyLevel == 3800 or MyLevel <= 3849 then
+            Mon = 'Dead Troupe [Lv. 3800]'
+            NameQuest = 'Kill 4 Dead Troupe'
+        elseif MyLevel == 3850 or MyLevel <= 3949 then
+            Mon = 'Dead Troupe Captain [Lv. 3850]'
+            NameQuest = 'Kill 4 Dead Troupe Captain'
+        elseif MyLevel == 3950 or MyLevel <= 49990 then
+            Mon = 'Ryu [Lv. 3975]'
+            NameQuest = 'Kill 1 Ryu'
+        end
+    end
+    if u53 then
+        if MyLevel == 4000 or MyLevel <= 4049 then
+            Mon = 'Deep Diver [Lv. 4000]'
+            NameQuest = 'Kill 4 Deep Diver'
+        elseif MyLevel == 4050 or MyLevel <= 4099 then
+            Mon = 'Fugitive [Lv. 4050]'
+            NameQuest = 'Kill Fugitive'
+        elseif MyLevel == 4100 or MyLevel <= 4149 then
+            Mon = 'Deep one Villager [Lv. 4100]'
+            NameQuest = 'Kill 4 Deep one Villager'
+        elseif MyLevel == 4150 or MyLevel <= 4199 then
+            Mon = 'Fishman Guardian [Lv. 4150]'
+            NameQuest = 'Kill 6 Fishman Guardian'
+        elseif MyLevel == 4200 or MyLevel <= 4249 then
+            Mon = 'The deep one [Lv. 4200]'
+            NameQuest = 'Kill The deep one'
+        elseif MyLevel == 4250 or MyLevel <= 4299 then
+            Mon = "Fishman King's Guard [Lv. 4250]"
+            NameQuest = "Kill Fishman King's Guard"
+        elseif MyLevel == 4300 or MyLevel <= 4324 then
+            Mon = 'Jungle Gorilla [Lv. 4300]'
+            NameQuest = 'Kill 5 Jungle Gorilla'
+        elseif MyLevel == 4325 or MyLevel <= 4349 then
+            Mon = 'Wilderness Gorilla [Lv. 4325]'
+            NameQuest = 'Kill 5 Wilderness Gorilla'
+        elseif MyLevel == 4350 or MyLevel <= 4374 then
+            Mon = 'Jungle Ape [Lv. 4350]'
+            NameQuest = 'Kill 5 Jungle Ape'
+        elseif MyLevel == 4375 or MyLevel <= 4399 then
+            Mon = 'Cyborg Gorilla [Lv. 4375]'
+            NameQuest = 'Kill 1 Cyborg Gorilla'
+        elseif MyLevel == 4400 or MyLevel <= 4449 then
+            Mon = 'Ripcurrent Raider [Lv. 4400]'
+            NameQuest = 'Kill 1 Ripcurrent Raider'
+        elseif MyLevel == 4450 or MyLevel <= 4499 then
+            Mon = 'Tidal Warrior [Lv. 4450]'
+            NameQuest = 'Kill 1 Tidal Warrior'
+        elseif MyLevel == 4500 or MyLevel <= 4549 then
+            Mon = 'Ocean Gladiator [Lv. 4500]'
+            NameQuest = 'Kill 1 Ocean Gladiator'
+        elseif MyLevel == 4550 or MyLevel <= 4599 then
+            Mon = 'Deepfire Combatant [Lv. 4550]'
+            NameQuest = 'Kill 4 Deepfire Combatant'
+        elseif MyLevel == 4600 or MyLevel <= 4649 then
+            Mon = 'Electro Abyss Warrior [Lv. 4600]'
+            NameQuest = 'Kill 1 Electro Abyss Warrior'
+        elseif MyLevel == 4650 or MyLevel <= 4699 then
+            Mon = 'Inferno Diver [Lv. 4650]'
+            NameQuest = 'Kill 1 Inferno Diver'
+        elseif MyLevel == 4700 or MyLevel <= 4749 then
+            Mon = 'Tempest Tidebreaker [Lv. 4700]'
+            NameQuest = 'Kill 1 Tempest Tidebreaker'
+        elseif MyLevel == 4750 or MyLevel <= 49900 then
+            Mon = 'Abyssal Swordsman [Lv. 4750]'
+            NameQuest = 'Kill 1 Abyssal Swordsman'
+        end
+    end
+end
+function CheckNPC()
+    MyLevel = game.Players.LocalPlayer.PlayerStats.lvl.Value
+
+    if u51 then
+        if MyLevel == 1 or MyLevel <= 49 then
+            NPC = 'Starter Island Quest'
+        elseif MyLevel == 50 or MyLevel <= 99 then
+            NPC = 'Pirate Island Quest'
+        elseif MyLevel == 100 or MyLevel <= 179 then
+            NPC = 'Soldier Town Quest'
+        elseif MyLevel == 180 or MyLevel <= 249 then
+            NPC = 'Shark Island Quest'
+        elseif MyLevel == 250 or MyLevel <= 399 then
+            NPC = 'Chef Ship Quest'
+        elseif MyLevel == 400 or MyLevel <= 524 then
+            NPC = 'Snow Island Quest'
+        elseif MyLevel == 525 or MyLevel <= 799 then
+            NPC = 'Desert Island Quest'
+        elseif MyLevel == 800 or MyLevel <= 999 then
+            NPC = 'Skyland Quest'
+        elseif MyLevel == 1000 or MyLevel <= 1199 then
+            NPC = 'Bubbleland Quest'
+        elseif MyLevel == 1200 or MyLevel <= 1499 then
+            NPC = 'Lobby Island Quest'
+        elseif MyLevel == 1500 or MyLevel <= 1699 then
+            NPC = 'Zombie Island Quest'
+        elseif MyLevel == 1700 or MyLevel <= 1999 then
+            NPC = 'War Island Quest'
+        elseif MyLevel == 2000 or MyLevel <= 4400 then
+            NPC = 'Fishland Quest'
+        end
+    end
+    if u52 then
+        if MyLevel == 2200 or MyLevel <= 2399 then
+            NPC = 'Japan 1 Quest'
+        elseif MyLevel == 2500 or MyLevel <= 2549 then
+            NPC = 'Japan 2 Quest'
+        elseif MyLevel == 2650 or MyLevel <= 2699 then
+            NPC = 'Japan 3 Quest'
+        elseif MyLevel == 2800 or MyLevel <= 2849 then
+            NPC = 'Japan 4 Quest'
+        elseif MyLevel == 2900 or MyLevel <= 2949 then
+            NPC = 'Japan 5 Quest'
+        elseif MyLevel == 3000 or MyLevel <= 3049 then
+            NPC = 'Japan 6 Quest'
+        elseif MyLevel == 3100 or MyLevel <= 3149 then
+            NPC = 'Skull Island Quest'
+        elseif MyLevel == 3190 or MyLevel <= 3199 then
+            NPC = 'Desert 2nd Quest'
+        elseif MyLevel == 3250 or MyLevel <= 3274 then
+            NPC = 'Loaf 1 Quest'
+        elseif MyLevel == 3275 or MyLevel <= 3299 then
+            NPC = 'Loaf 2 Quest'
+        elseif MyLevel == 3375 or MyLevel <= 3399 then
+            NPC = 'Shred Endangering Quest'
+        elseif MyLevel == 3450 or MyLevel <= 3499 then
+            NPC = 'Skull Pirate Island Quest'
+        elseif MyLevel == 3525 or MyLevel <= 3549 then
+            NPC = 'Soldier Head Quater 1 Quest'
+        elseif MyLevel == 3550 or MyLevel <= 3599 then
+            NPC = 'Soldier Head Quater 2 Quest'
+        elseif MyLevel == 3625 or MyLevel <= 3649 then
+            NPC = 'Fiore 1 Quest'
+        elseif MyLevel == 3675 or MyLevel <= 3699 then
+            NPC = 'Fiore 2 Quest'
+        elseif MyLevel == 3775 or MyLevel <= 3799 then
+            NPC = 'Fiore 3 Quest'
+        elseif MyLevel == 3800 or MyLevel <= 4700 then
+            NPC = 'Fiore 4 Quest'
+        end
+    end
+    if u53 then
+        if MyLevel == 4000 or MyLevel <= 4149 then
+            NPC = 'The Unearthly 1 Quest'
+        elseif MyLevel == 4250 or MyLevel <= 4299 then
+            NPC = 'The Unearthly 2 Quest'
+        elseif MyLevel == 4375 or MyLevel <= 4399 then
+            NPC = 'The Shallow 1 Quest'
+        elseif MyLevel == 4500 or MyLevel <= 4549 then
+            NPC = 'Drakenhold Fortress Quest'
+        elseif MyLevel == 4650 or MyLevel <= 4699 then
+            NPC = 'Forgotten Coliseum Quest'
+        elseif MyLevel == 4750 or MyLevel <= 4900 then
+            NPC = 'Forgotten Coliseum Quest 2'
+        end
+    end
+end
+function UnEquipWeapon(p55)
+    local _Character = game.Players.LocalPlayer.Character
+
+    if _Character:FindFirstChild(p55) then
+        _G.NotAutoEquip = true
+
+        wait(0.5)
+
+        _Character[p55].Parent = game.Players.LocalPlayer.Backpack
+
+        wait(0.1)
+
+        _G.NotAutoEquip = false
+    end
+end
+function EquipWeapon(p57)
+    if not _G.NotAutoEquip then
+        local _Backpack = game.Players.LocalPlayer.Backpack
+
+        if _Backpack:FindFirstChild(p57) then
+            local v59 = _Backpack:FindFirstChild(p57)
+
+            wait(0.1)
+            game.Players.LocalPlayer.Character.Humanoid:EquipTool(v59)
+        end
+    end
+end
+
+local _HumanoidRootPart = game.Players.LocalPlayer.Character:FindFirstChild('HumanoidRootPart')
+
+function TPCheck(p61)
+    if _HumanoidRootPart and 600 < (p61.Position - game.Players.LocalPlayer.Character.HumanoidRootPart.Position).Magnitude then
+        game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = p61
+    end
+end
+
+local u62 = nil
+local u63 = nil
+
+function ValueMob(p64)
+    local v65, v66, v67 = pairs(workspace.Monster.Mon:GetChildren())
+    local v68 = 0
+
+    while true do
+        local v69
+
+        v67, v69 = v65(v66, v67)
+
+        if v67 == nil then
+            break
+        end
+        if v69.Name == p64.Name then
+            v68 = v68 + 1
+        end
+    end
+
+    return v68
+end
+function BringMob(p70)
+    pcall(function()
+        if u62 ~= p70 then
+            u62 = p70
+            u63 = p70.PrimaryPart.CFrame
+        end
+        if ValueMob(p70) > 1 then
+            local v71, v72, v73 = pairs(workspace.Monster.Mon:GetChildren())
+
+            while true do
+                local v74
+
+                v73, v74 = v71(v72, v73)
+
+                if v73 == nil then
+                    break
+                end
+                if v74.Name == p70.Name and (p70:FindFirstChild('HumanoidRootPart') and (v74:FindFirstChild('HumanoidRootPart') and v74.Humanoid.Health > 0) and game.Players.LocalPlayer.Character:FindFirstChild('HumanoidRootPart')) then
+                    v74.PrimaryPart.CFrame = u63
+
+                    sethiddenproperty(game.Players.LocalPlayer, 'SimulationRadius', math.huge)
+                end
+            end
+        end
+    end)
+end
+
+local u75 = nil
+local u76 = nil
+
+function ValueMobRaid(p77)
+    local v78, v79, v80 = pairs(workspace.MOB:GetChildren())
+    local v81 = 0
+
+    while true do
+        local v82
+
+        v80, v82 = v78(v79, v80)
+
+        if v80 == nil then
+            break
+        end
+        if v82.Name == p77.Name then
+            v81 = v81 + 1
+        end
+    end
+
+    return v81
+end
+function BringMobRaid(p83)
+    pcall(function()
+        if u75 ~= p83 then
+            u75 = p83
+            u76 = p83.PrimaryPart.CFrame
+        end
+        if ValueMobRaid(p83) > 1 then
+            local v84, v85, v86 = pairs(workspace.MOB:GetChildren())
+
+            while true do
+                local v87
+
+                v86, v87 = v84(v85, v86)
+
+                if v86 == nil then
+                    break
+                end
+                if v87.Name == p83.Name and (p83:FindFirstChild('HumanoidRootPart') and (v87:FindFirstChild('HumanoidRootPart') and v87.Humanoid.Health > 0) and game.Players.LocalPlayer.Character:FindFirstChild('HumanoidRootPart')) then
+                    v87.PrimaryPart.CFrame = u76
+
+                    sethiddenproperty(game.Players.LocalPlayer, 'SimulationRadius', math.huge)
+                end
+            end
+        end
+    end)
+end
+function TP(p88)
+    if _HumanoidRootPart then
+        game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = p88
+    end
+end
+
+spawn(function()
+    while wait() do
+        pcall(function()
+            if _G.Settings.Config.SelectMethod ~= 'Behind' then
+                if _G.Settings.Config.SelectMethod ~= 'Below' then
+                    if _G.Settings.Config.SelectMethod ~= 'Upper' then
+                        MethodFarm = CFrame.new(0, 0, 0)
+                    else
+                        MethodFarm = CFrame.new(0, _G.Settings.Config.DistanceMon, 0) * CFrame.Angles(math.rad(-90), 0, 0)
+                    end
+                else
+                    MethodFarm = CFrame.new(0, -_G.Settings.Config.DistanceMon, 0) * CFrame.Angles(math.rad(90), 0, 0)
+                end
+            else
+                MethodFarm = CFrame.new(0, 0, _G.Settings.Config.DistanceMon)
+            end
+        end)
+    end
+end)
+spawn(function()
+    while wait() do
+        pcall(function()
+            local _PlayerStats = game.Players.LocalPlayer.PlayerStats
+            local _SelectWeapon = _G.Settings.Config.SelectWeapon
+
+            if _SelectWeapon == 'Melee' then
+                WeaponFarm = _PlayerStats.FightingStyle.Value
+            elseif _SelectWeapon == 'Sword' then
+                WeaponFarm = _PlayerStats.SwordName.Value
+            elseif _SelectWeapon == 'Fruit' then
+                WeaponFarm = _PlayerStats.DFName.Value
+            end
+        end)
+    end
+end)
+spawn(function()
+    while wait(0.2) do
+        if _G.AutoSkill and (_G.Settings.Config.SelectWeapon == 'Fruit' or _G.Settings.Config.AutoSkill) then
+            if _G.Settings.Config.SelectSkill ~= 'Z' then
+                if _G.Settings.Config.SelectSkill ~= 'Z,X' then
+                    if _G.Settings.Config.SelectSkill ~= 'Z,X,C' then
+                        if _G.Settings.Config.SelectSkill ~= 'Z,X,C,V' then
+                            if _G.Settings.Config.SelectSkill == 'Z,X,C,V,E' then
+                                SkillDown('Z')
+                                SkillUp('Z')
+                                SkillDown('X')
+                                SkillUp('X')
+                                SkillDown('C')
+                                SkillUp('C')
+                                SkillDown('V')
+                                SkillUp('V')
+                                SkillDown('E')
+                                SkillUp('E')
+                            end
+                        else
+                            SkillDown('Z')
+                            SkillUp('Z')
+                            SkillDown('X')
+                            SkillUp('X')
+                            SkillDown('C')
+                            SkillUp('C')
+                            SkillDown('V')
+                            SkillUp('V')
+                        end
+                    else
+                        SkillDown('Z')
+                        SkillUp('Z')
+                        SkillDown('X')
+                        SkillUp('X')
+                        SkillDown('C')
+                        SkillUp('C')
+                    end
+                else
+                    SkillDown('Z')
+                    SkillUp('Z')
+                    SkillDown('X')
+                    SkillUp('X')
+                end
+            else
+                SkillDown('Z')
+                SkillUp('Z')
+            end
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Main.AutoFarm or (_G.Settings.Main.Minion or (_G.Settings.Main.FarmNear or (_G.Settings.Main.AutoFarmMob or (_G.Settings.Main.AutoFarmBoss or (_G.Settings.Boss.AutoLord or (_G.Settings.Boss.AutoMonster or (_G.Settings.Boss.AutoSeaBeast or (_G.Settings.Boss.AutoGhost or (_G.Settings.Boss.AutoHydraKing or (_G.Settings.Boss.AutoOden or (_G.Settings.Boss.AutoJack or (_G.Settings.Boss.AutoBigmom or (_G.Settings.Raid.RaidFarm or (_G.Settings.Boss.AutoBushido or (_G.Settings.Boss.AutoSkullKing or (_G.Settings.Boss.AutoChaos or (_G.Settings.Boss.AutoDeepSea or (_G.Settings.Boss.AutoInferno or (_G.Settings.Boss.AutoAbyss or (_G.Settings.Boss.AutoLordSaber or (_G.Settings.Boss.AutoDragon or (_G.Settings.Main.AutoCandy1 or (_G.Settings.Main.AutoCandy2 or _G.Settings.Main.AutoCandy3))))))))))))))))))))))) then
+            pcall(function()
+                local _SelectWeapon2 = _G.Settings.Config.SelectWeapon
+
+                if _SelectWeapon2 == 'Melee' then
+                    game.ReplicatedStorage.Chest.Remotes.Functions.SkillAction:InvokeServer('FS_' .. WeaponFarm .. '_M1')
+                elseif _SelectWeapon2 == 'Sword' then
+                    game.ReplicatedStorage.Chest.Remotes.Functions.SkillAction:InvokeServer('SW_' .. WeaponFarm .. '_M1')
+                end
+                if _G.Settings.Config.AutoSkill then
+                    _G.AutoSkill = true
+                end
+            end)
+        else
+            _G.AutoSkill = false
+        end
+    end
+end)
+
+function Stat(p92)
+    game:GetService('Players').LocalPlayer.PlayerGui.MainGui.StarterFrame.StatsFrame.RemoteEvent:FireServer(p92, 1)
+end
+function SkillDown(p93)
+    game:GetService('VirtualInputManager'):SendKeyEvent(true, p93, false, game)
+    task.wait(0.2)
+end
+function SkillUp(p94)
+    game:GetService('VirtualInputManager'):SendKeyEvent(false, p94, false, game)
+    task.wait(0.2)
+end
+
+spawn(function()
+    while wait() do
+        if _G.Settings.Main.AutoFarm then
+            pcall(function()
+                CheckLv()
+                CheckNPC()
+
+                if game.Players.LocalPlayer.CurrentQuest.Value ~= NameQuest then
+                    game:GetService('ReplicatedStorage').Chest.Remotes.Functions.Quest:InvokeServer('take', NameQuest)
+                end
+
+                local v95, v96, v97 = ipairs(game.Workspace.Monster:GetDescendants())
+                local v98 = false
+
+                while true do
+                    local v99
+
+                    v97, v99 = v95(v96, v97)
+
+                    if v97 == nil then
+                        if not v98 then
+                            TPCheck(game.Workspace.AllNPC[NPC].CFrame)
+
+                            if u52 then
+                                MyLevel = game.Players.LocalPlayer.PlayerStats.lvl.Value
+
+                                if MyLevel == 3750 or MyLevel <= 3774 then
+                                    TPCheck(CFrame.new(7813, 177, -4254))
+                                end
+                                if MyLevel == 3775 or MyLevel <= 3799 then
+                                    TPCheck(CFrame.new(7859, 462, -2557))
+                                end
+                            end
+
+                            TP(game.ReplicatedStorage.MOB[Mon].WorldPivot * CFrame.new(0, 0.5, 0))
+                        end
+
+                        return
+                    end
+                    if v99.Name == Mon and (v99:FindFirstChild('Humanoid') and (v99:FindFirstChild('HumanoidRootPart') and v99.Humanoid.Health > 0)) then
+                        v98 = true
+                    end
+                end
+
+                task.wait()
+
+                if _G.Settings.Config.BringMob then
+                    BringMob(v99)
+                end
+
+                TP(v99.HumanoidRootPart.CFrame * MethodFarm)
+                EquipWeapon(WeaponFarm)
+
+                if _G.Settings.Main.AutoFarm and (v99.Parent and v99.Humanoid.Health > 0) then
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Main.FarmNear then
+            pcall(function()
+                local v100, v101, v102 = ipairs(game.Workspace.Monster:GetDescendants())
+                local v103
+
+                v102, v103 = v100(v101, v102)
+
+                if v102 == nil then
+                    return
+                end
+                if not v103:FindFirstChild('HumanoidRootPart') or v103.Humanoid.Health <= 0 then
+                end
+
+                while true do
+                    task.wait()
+
+                    if _G.Settings.Config.BringMob then
+                        BringMob(v103)
+                    end
+
+                    TP(v103.HumanoidRootPart.CFrame * MethodFarm)
+                    EquipWeapon(WeaponFarm)
+
+                    if not _G.Settings.Main.FarmNear or (not v103.Parent or v103.Humanoid.Health <= 0) then
+                    end
+                end
+            end)
+        end
+    end
+end)
+
+function Hop()
+    local _PlaceId = game.PlaceId
+    local u105 = {}
+    local u106 = ''
+    local _hour = os.date('!*t').hour
+
+    function TPReturner()
+        local v108
+
+        if u106 ~= '' then
+            v108 = game.HttpService:JSONDecode(game:HttpGet('https://games.roblox.com/v1/games/' .. _PlaceId .. '/servers/Public?sortOrder=Asc&limit=100&cursor=' .. u106))
+        else
+            v108 = game.HttpService:JSONDecode(game:HttpGet('https://games.roblox.com/v1/games/' .. _PlaceId .. '/servers/Public?sortOrder=Asc&limit=100'))
+        end
+        if v108.nextPageCursor and (v108.nextPageCursor ~= 'null' and v108.nextPageCursor ~= nil) then
+            u106 = v108.nextPageCursor
+        end
+
+        local v109, v110, v111 = pairs(v108.data)
+        local v112 = 0
+
+        while true do
+            local v113
+
+            v111, v113 = v109(v110, v111)
+
+            if v111 == nil then
+                break
+            end
+
+            local v114 = true
+            local u115 = tostring(v113.id)
+
+            if tonumber(v113.maxPlayers) > tonumber(v113.playing) then
+                local v116, v117, v118 = pairs(u105)
+
+                while true do
+                    local v119
+
+                    v118, v119 = v116(v117, v118)
+
+                    if v118 == nil then
+                        break
+                    end
+                    if v112 == 0 then
+                        if tonumber(_hour) ~= tonumber(v119) then
+                            pcall(function()
+                                u105 = {}
+
+                                table.insert(u105, _hour)
+                            end)
+                        end
+                    elseif u115 == tostring(v119) then
+                        v114 = false
+                    end
+
+                    v112 = v112 + 1
+                end
+
+                if v114 == true then
+                    table.insert(u105, u115)
+                    wait()
+                    pcall(function()
+                        wait()
+                        game:GetService('TeleportService'):TeleportToPlaceInstance(_PlaceId, u115, game.Players.LocalPlayer)
+                    end)
+                    wait(4)
+                end
+            end
+        end
+    end
+    function Teleport()
+        while wait() do
+            pcall(function()
+                TPReturner()
+
+                if u106 ~= '' then
+                    TPReturner()
+                end
+            end)
+        end
+    end
+
+    Teleport()
+end
+
+spawn(function()
+    while wait() do
+        if _G.Settings.Main.Minion then
+            pcall(function()
+                if not game.Workspace.EventSpawns.Spawn:FindFirstChild('Chest') then
+                    local v120, v121, v122 = ipairs(game.Workspace.Monster.Mon:GetDescendants())
+
+                    while true do
+                        local v123
+
+                        v122, v123 = v120(v121, v122)
+
+                        if v122 == nil then
+                            break
+                        end
+                        if v123.Name == 'Minion' or v123.Name == 'Boss' and (v123:FindFirstChild('Humanoid') and (v123:FindFirstChild('HumanoidRootPart') and v123.Humanoid.Health > 0)) then
+                            task.wait()
+                            TP(v123.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+
+                            if _G.Settings.Main.Minion and (v123.Parent and v123.Humanoid.Health > 0) then
+                            end
+                        else
+                            TP(CFrameMinion)
+                        end
+                    end
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoChaos then
+            pcall(function()
+                local v124, v125, v126 = ipairs(game.Workspace.SeaMonster:GetChildren())
+                local v127 = false
+
+                while true do
+                    local v128
+
+                    v126, v128 = v124(v125, v126)
+
+                    if v126 == nil then
+                        break
+                    end
+                    if v128.Name == 'Chaos Kraken' and (v128:FindFirstChild('Humanoid') and (v128:FindFirstChild('HumanoidRootPart') and v128.Humanoid.Health > 0)) then
+                        v127 = true
+
+                        repeat
+                            task.wait()
+                            TP(v128.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoChaos or (not v128.Parent or v128.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v127 then
+                    TP(game.ReplicatedStorage.MOB['Chaos Kraken'].WorldPivot * CFrame.new(0, 0.5, 0))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoDeepSea then
+            pcall(function()
+                local v129, v130, v131 = ipairs(game.Workspace.SeaMonster:GetChildren())
+                local v132 = false
+
+                while true do
+                    local v133
+
+                    v131, v133 = v129(v130, v131)
+
+                    if v131 == nil then
+                        break
+                    end
+                    if v133.Name == 'Deepsea Crusher' and (v133:FindFirstChild('Humanoid') and (v133:FindFirstChild('HumanoidRootPart') and v133.Humanoid.Health > 0)) then
+                        v132 = true
+
+                        repeat
+                            task.wait()
+                            TP(v133.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoDeepSea or (not v133.Parent or v133.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v132 then
+                    TP(game.ReplicatedStorage.MOB['Deepsea Crusher'].WorldPivot * CFrame.new(0, 0.5, 0))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoInferno then
+            pcall(function()
+                local v134, v135, v136 = ipairs(game.Workspace.SeaMonster:GetChildren())
+                local v137 = false
+
+                while true do
+                    local v138
+
+                    v136, v138 = v134(v135, v136)
+
+                    if v136 == nil then
+                        break
+                    end
+                    if v138.Name == 'Drakenfyr the Inferno King' and (v138:FindFirstChild('Humanoid') and (v138:FindFirstChild('HumanoidRootPart') and v138.Humanoid.Health > 0)) then
+                        v137 = true
+
+                        repeat
+                            task.wait()
+                            TP(v138.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoInferno or (not v138.Parent or v138.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v137 then
+                    TP(game.ReplicatedStorage.MOB['Drakenfyr the Inferno King'].WorldPivot * CFrame.new(0, 0.5, 0))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoAbyss then
+            pcall(function()
+                local v139, v140, v141 = ipairs(game.Workspace.SeaMonster:GetChildren())
+                local v142 = false
+
+                while true do
+                    local v143
+
+                    v141, v143 = v139(v140, v141)
+
+                    if v141 == nil then
+                        break
+                    end
+                    if v143.Name == 'Deepsea Tyrant, Karkul' and (v143:FindFirstChild('Humanoid') and (v143:FindFirstChild('HumanoidRootPart') and v143.Humanoid.Health > 0)) then
+                        v142 = true
+
+                        repeat
+                            task.wait()
+                            TP(v143.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoAbyss or (not v143.Parent or v143.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v142 then
+                    TP(game.ReplicatedStorage.MOB['Deepsea Tyrant, Karkul'].WorldPivot * CFrame.new(0, 0.5, 0))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Raid.RaidFarm then
+            pcall(function()
+                local v144, v145, v146 = pairs(game:GetService('Workspace').MOB:GetChildren())
+
+                while true do
+                    local v147
+
+                    v146, v147 = v144(v145, v146)
+
+                    if v146 == nil then
+                        break
+                    end
+                    if v147:FindFirstChild('Humanoid') and (v147:FindFirstChild('HumanoidRootPart') and v147.Humanoid.Health > 0) then
+                        TP(v147.HumanoidRootPart.CFrame * MethodFarm)
+                        EquipWeapon(WeaponFarm)
+
+                        if _G.Settings.Config.BringMob then
+                            BringMobRaid(v147)
+                        end
+                        if _G.Settings.Raid.SafeMode then
+                            local _Character2 = game.Players.localPlayer.Character
+
+                            MinHealth = game.Players.LocalPlayer.Character.Humanoid.MaxHealth * 49 / 100
+
+                            if _Character2.Humanoid.Health < MinHealth then
+                                _Character2.HumanoidRootPart.CFrame = v147.HumanoidRootPart.CFrame * CFrame.new(0, 9000, 0)
+                            end
+                        end
+                    end
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Main.ChestMinion then
+            local u149 = {}
+
+            pcall(function()
+                local v150, v151, v152 = ipairs(game.Workspace.EventSpawns:GetDescendants())
+
+                while true do
+                    local v153
+
+                    v152, v153 = v150(v151, v152)
+
+                    if v152 == nil then
+                        break
+                    end
+                    if v153.Name == 'Chest' and v153:FindFirstChild('RootPart') then
+                        table.insert(u149, v153)
+                    end
+                end
+            end)
+
+            if #u149 > 0 then
+                local v154 = u149[math.random(1, #u149)]
+
+                TP(v154.RootPart.CFrame)
+            end
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        local _huge = math.huge
+        local v156, v157, v158 = pairs(game.Workspace.SpawnPoints:GetChildren())
+        local v159 = nil
+
+        while true do
+            local v160
+
+            v158, v160 = v156(v157, v158)
+
+            if v158 == nil then
+                break
+            end
+
+            local _Magnitude = (game.Players.LocalPlayer.Character.HumanoidRootPart.Position - v160.Position).Magnitude
+
+            if _Magnitude < _huge then
+                v159 = v160
+                _huge = _Magnitude
+            end
+        end
+
+        if v159 then
+            CFrameNear = v159.CFrame
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoDragon then
+            pcall(function()
+                local v162 = false
+
+                if not (game:GetService('Workspace').Monster.Boss:FindFirstChild('Dragon [Lv. 5000]') or game.Players.LocalPlayer.PlayerGui.MainGui.StarterFrame.Inventory_Frame.ScrollingFrameMaterial:FindFirstChild("Dragon's Orb")) then
+                    local v163, v164, v165 = ipairs(game.Workspace.Monster.Boss:GetChildren())
+
+                    while true do
+                        local v166
+
+                        v165, v166 = v163(v164, v165)
+
+                        if v165 == nil then
+                            break
+                        end
+                        if v166.Name == 'Elite Skeleton [Lv. 3100]' and (v166:FindFirstChild('Humanoid') and (v166:FindFirstChild('HumanoidRootPart') and v166.Humanoid.Health > 0)) then
+                            v162 = true
+
+                            repeat
+                                task.wait()
+                                TP(v166.HumanoidRootPart.CFrame * MethodFarm)
+                                EquipWeapon(WeaponFarm)
+                            until not _G.Settings.Boss.AutoDragon or (not v166.Parent or v166.Humanoid.Health <= 0)
+                        end
+                    end
+
+                    if game.Players.LocalPlayer.CurrentQuest.Value ~= 'Kill 1 Elite Skeleton' then
+                        game:GetService('ReplicatedStorage').Chest.Remotes.Functions.Quest:InvokeServer(unpack({
+                            'take',
+                            'Kill 1 Elite Skeleton',
+                        }))
+                    end
+                end
+                if not v162 then
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-5757, 180, 7209)
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoDragon then
+            pcall(function()
+                local v167, v168, v169 = ipairs(game.Workspace.Monster.Boss:GetChildren())
+                local v170 = false
+
+                while true do
+                    local v171
+
+                    v169, v171 = v167(v168, v169)
+
+                    if v169 == nil then
+                        break
+                    end
+                    if v171.Name == 'Dragon [Lv. 5000]' and (v171:FindFirstChild('Humanoid') and (v171:FindFirstChild('HumanoidRootPart') and v171.Humanoid.Health > 0)) then
+                        v170 = true
+
+                        repeat
+                            task.wait()
+                            TP(v171.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoDragon or (not v171.Parent or v171.Humanoid.Health <= 0)
+                    end
+                end
+
+                if game.Players.LocalPlayer.PlayerGui.MainGui.StarterFrame.Inventory_Frame.ScrollingFrameMaterial:FindFirstChild("Dragon's Orb").Amount ~= 'X0' then
+                    local v172 = {
+                        workspace.AllNPC.SummonDragon,
+                    }
+
+                    game:GetService('ReplicatedStorage').Chest.Remotes.Functions.CheckQuest:InvokeServer(unpack(v172))
+
+                    local v173, v174, v175 = pairs(game.Players.LocalPlayer.PlayerGui:GetDescendants())
+
+                    while true do
+                        local v176
+
+                        v175, v176 = v173(v174, v175)
+
+                        if v175 == nil then
+                            break
+                        end
+                        if v176.Name == 'Dialogue' then
+                            v176.Accept.Size = UDim2.new(0, 10000, 0, 10000)
+                            v176.Accept.Position = UDim2.new(-2, 0, -5, 0)
+                            v176.Accept.ImageTransparency = 1
+                        end
+                    end
+
+                    game:GetService('VirtualUser'):Button1Down(Vector2.new(50, 50))
+                    game:GetService('VirtualUser'):Button1Up(Vector2.new(50, 50))
+
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = workspace.AllNPC.SummonDragon.CFrame * CFrame.new(0, -1, 1)
+                end
+                if not v170 then
+                    TP(game.ReplicatedStorage.MOB['Dragon [Lv. 5000]'].WorldPivot * CFrame.new(0, 0.5, 0))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Shop.TPFruit then
+            pcall(function()
+                local v177, v178, v179 = pairs(game.Workspace.AllDroppedFruit:GetDescendants())
+
+                while true do
+                    local v180
+
+                    v179, v180 = v177(v178, v179)
+
+                    if v179 == nil then
+                        break
+                    end
+                    if v180:FindFirstChild('TouchInterest') then
+                        firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, v180, 0)
+                        fretouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, v180, 1)
+                    end
+                end
+
+                local v181, v182, v183 = pairs(game.Workspace.AllspawnDF:GetDescendants())
+
+                while true do
+                    local v184
+
+                    v183, v184 = v181(v182, v183)
+
+                    if v183 == nil then
+                        break
+                    end
+                    if v184:FindFirstChild('TouchInterest') then
+                        firetouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, v184, 0)
+                        fretouchinterest(game.Players.LocalPlayer.Character.HumanoidRootPart, v184, 1)
+                    end
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Main.AutoCandy1 then
+            pcall(function()
+                local v185, v186, v187 = ipairs(game.Workspace.Monster.Mon:GetChildren())
+                local v188 = false
+
+                while true do
+                    local v189
+
+                    v187, v189 = v185(v186, v187)
+
+                    if v187 == nil then
+                        if game.Players.LocalPlayer.CurrentQuest.Value ~= 'Kill 5 Zombies' then
+                            game:GetService('ReplicatedStorage').Chest.Remotes.Functions.Quest:InvokeServer(unpack({
+                                'take',
+                                'Kill 5 Zombies',
+                            }))
+                        end
+                        if not v188 then
+                            TP(game.Workspace.AllNPC['Zombie Island Quest'].CFrame)
+                        end
+
+                        return
+                    end
+                    if v189.Name == 'Zombie [Lv. 1500]' or v189.Name == 'Elite Zombie [Lv. 1550]' and (v189:FindFirstChild('Humanoid') and (v189:FindFirstChild('HumanoidRootPart') and v189.Humanoid.Health > 0)) then
+                        v188 = true
+                    end
+                end
+
+                task.wait()
+                TP(v189.HumanoidRootPart.CFrame * MethodFarm)
+
+                if _G.Settings.Config.BringMob then
+                    BringMob(v189)
+                end
+
+                EquipWeapon(WeaponFarm)
+
+                if _G.Settings.Main.AutoCandy1 and (v189.Parent and v189.Humanoid.Health > 0) then
+                else
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Main.AutoCandy2 then
+            pcall(function()
+                local v190, v191, v192 = ipairs(game.Workspace.Monster.Mon:GetChildren())
+                local v193 = false
+
+                while true do
+                    local v194
+
+                    v192, v194 = v190(v191, v192)
+
+                    if v192 == nil then
+                        if game.Players.LocalPlayer.CurrentQuest.Value ~= 'Kill 4 Skull Pirates' then
+                            game:GetService('ReplicatedStorage').Chest.Remotes.Functions.Quest:InvokeServer(unpack({
+                                'take',
+                                'Kill 4 Skull Pirates',
+                            }))
+                        end
+                        if not v193 then
+                            TP(game.Workspace.AllNPC['Skull Island Quest'].CFrame)
+                        end
+
+                        return
+                    end
+                    if v194.Name == 'Skull Pirate [Lv. 3050]' and (v194:FindFirstChild('Humanoid') and (v194:FindFirstChild('HumanoidRootPart') and v194.Humanoid.Health > 0)) then
+                        v193 = true
+                    end
+                end
+
+                task.wait()
+                TP(v194.HumanoidRootPart.CFrame * MethodFarm)
+
+                if _G.Settings.Config.BringMob then
+                    BringMob(v194)
+                end
+
+                EquipWeapon(WeaponFarm)
+
+                if _G.Settings.Main.AutoCandy2 and (v194.Parent and v194.Humanoid.Health > 0) then
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Main.AutoCandy3 then
+            pcall(function()
+                local v195, v196, v197 = ipairs(game.Workspace.Monster.Mon:GetChildren())
+                local v198 = false
+
+                while true do
+                    local v199
+
+                    v197, v199 = v195(v196, v197)
+
+                    if v197 == nil then
+                        if game.Players.LocalPlayer.CurrentQuest.Value ~= 'Kill 5 Wilderness Gorilla' then
+                            game:GetService('ReplicatedStorage').Chest.Remotes.Functions.Quest:InvokeServer(unpack({
+                                'take',
+                                'Kill 5 Wilderness Gorilla',
+                            }))
+                        end
+                        if not v198 then
+                            TP(game.Workspace.AllNPC['The Shallow 1 Quest'].CFrame)
+                        end
+
+                        return
+                    end
+                    if v199.Name == 'Wilderness Gorilla [Lv. 4325]' and (v199:FindFirstChild('Humanoid') and (v199:FindFirstChild('HumanoidRootPart') and v199.Humanoid.Health > 0)) then
+                        v198 = true
+                    end
+                end
+
+                task.wait()
+                TP(v199.HumanoidRootPart.CFrame * MethodFarm)
+
+                if _G.Settings.Config.BringMob then
+                    BringMob(v199)
+                end
+
+                EquipWeapon(WeaponFarm)
+
+                if _G.Settings.Main.AutoCandy3 and (v199.Parent and v199.Humanoid.Health > 0) then
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Shop.AutoStore then
+            pcall(function()
+                if not game.Players.LocalPlayer.PlayerGui:FindFirstChild('EatFruitBecky') then
+                    local v200, v201, v202 = pairs(game.Players.LocalPlayer.Backpack:GetChildren())
+
+                    while true do
+                        local v203
+
+                        v202, v203 = v200(v201, v202)
+
+                        if v202 == nil then
+                            break
+                        end
+                        if v203:IsA('Tool') and string.find(v203.Name, 'Fruit') then
+                            game.Players.LocalPlayer.Character.Humanoid:EquipTool(v203)
+                        end
+                    end
+
+                    local v204, v205, v206 = pairs(game.Players.LocalPlayer.Character:GetChildren())
+
+                    while true do
+                        local v207
+
+                        v206, v207 = v204(v205, v206)
+
+                        if v206 == nil then
+                            break
+                        end
+                        if v207:IsA('Tool') and string.find(v207.Name, 'Fruit') then
+                            game:GetService('VirtualUser'):Button1Down(Vector2.new(50, 50))
+                            game:GetService('VirtualUser'):Button1Up(Vector2.new(50, 50))
+                        end
+                    end
+                end
+                if game.Players.LocalPlayer.PlayerGui:FindFirstChild('EatFruitBecky') then
+                    local v208, v209, v210 = pairs(game.Players.LocalPlayer.PlayerGui.EatFruitBecky:GetDescendants())
+
+                    while true do
+                        local v211
+
+                        v210, v211 = v208(v209, v210)
+
+                        if v210 == nil then
+                            break
+                        end
+                        if v211.Name == 'Dialogue' then
+                            v211.Collect.Size = UDim2.new(0, 10000, 0, 10000)
+                            v211.Collect.Position = UDim2.new(-2, 0, -5, 0)
+                            v211.Collect.ImageTransparency = 1
+                        end
+                    end
+
+                    game:GetService('VirtualUser'):Button1Down(Vector2.new(50, 50))
+                    game:GetService('VirtualUser'):Button1Up(Vector2.new(50, 50))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Shop.RamdomFruit then
+            pcall(function()
+                game:GetService('ReplicatedStorage').Chest.Remotes.Functions.UseKey:InvokeServer(_G.Settings.Shop.SelectKey, _G.Settings.Shop.SelectOpen)
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        pcall(function()
+            local v212, v213, v214 = pairs(game.ReplicatedStorage.MOB:GetChildren())
+
+            while true do
+                local v215
+
+                v214, v215 = v212(v213, v214)
+
+                if v214 == nil then
+                    break
+                end
+                if v215.Name == 'Boss' or v215.Name == 'Minion' and v215:FindFirstChild('HumanoidRootPart') then
+                    CFrameMinion = v215.HumanoidRootPart.CFrame
+                end
+            end
+        end)
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Shop.BuyChest then
+            pcall(function()
+                game:GetService('ReplicatedStorage').Chest.Remotes.Functions.BuyKey:InvokeServer(_G.Settings.Shop.SelectKey, 1)
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Main.AutoFarmMob then
+            pcall(function()
+                local v216, v217, v218 = ipairs(game.Workspace.Monster:GetDescendants())
+                local v219 = false
+
+                while true do
+                    local v220
+
+                    v218, v220 = v216(v217, v218)
+
+                    if v218 == nil then
+                        if not v219 then
+                            TP(game.ReplicatedStorage.MOB[_G.Settings.Main.SelectMob].WorldPivot * CFrame.new(0, 0.5, 0))
+                        end
+
+                        return
+                    end
+                    if v220.Name == _G.Settings.Main.SelectMob and (v220:FindFirstChild('Humanoid') and (v220:FindFirstChild('HumanoidRootPart') and v220.Humanoid.Health > 0)) then
+                        v219 = true
+                    end
+                end
+
+                task.wait()
+
+                if _G.Settings.Config.BringMob then
+                    BringMob(v220)
+                end
+
+                TP(v220.HumanoidRootPart.CFrame * MethodFarm)
+                EquipWeapon(WeaponFarm)
+
+                if _G.Settings.Main.AutoFarmMob and (v220.Parent and v220.Humanoid.Health > 0) then
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Main.AutoFarmBoss then
+            pcall(function()
+                local v221, v222, v223 = ipairs(game.Workspace.Monster.Boss:GetChildren())
+                local v224 = false
+
+                while true do
+                    local v225
+
+                    v223, v225 = v221(v222, v223)
+
+                    if v223 == nil then
+                        break
+                    end
+                    if v225.Name == _G.Settings.Main.SelectBoss and (v225:FindFirstChild('Humanoid') and (v225:FindFirstChild('HumanoidRootPart') and v225.Humanoid.Health > 0)) then
+                        v224 = true
+
+                        repeat
+                            task.wait()
+                            TP(v225.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Main.AutoFarmBoss or (not v225.Parent or v225.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v224 then
+                    TP(game.ReplicatedStorage.MOB[_G.Settings.Main.SelectBoss].WorldPivot * CFrame.new(0, 0.5, 0))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoLord then
+            pcall(function()
+                local v226, v227, v228 = ipairs(game.Workspace.Monster.Boss:GetChildren())
+                local v229 = false
+
+                while true do
+                    local v230
+
+                    v228, v230 = v226(v227, v228)
+
+                    if v228 == nil then
+                        break
+                    end
+                    if v230.Name == 'Expert Swordman [Lv. 3000]' and (v230:FindFirstChild('Humanoid') and (v230:FindFirstChild('HumanoidRootPart') and v230.Humanoid.Health > 0)) then
+                        v229 = true
+
+                        repeat
+                            task.wait()
+                            TP(v230.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoLord or (not v230.Parent or v230.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v229 then
+                    TP(game.ReplicatedStorage.MOB['Expert Swordman [Lv. 3000]'].WorldPivot * CFrame.new(0, 0.5, 0))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoBushido then
+            pcall(function()
+                local v231, v232, v233 = ipairs(game.Workspace.Monster.Boss:GetChildren())
+                local v234 = false
+
+                while true do
+                    local v235
+
+                    v233, v235 = v231(v232, v233)
+
+                    if v233 == nil then
+                        break
+                    end
+                    if v235.Name == 'Bushido Ape [Lv. 5000]' and (v235:FindFirstChild('Humanoid') and (v235:FindFirstChild('HumanoidRootPart') and v235.Humanoid.Health > 0)) then
+                        v234 = true
+
+                        repeat
+                            task.wait()
+                            TP(v235.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoBushido or (not v235.Parent or v235.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v234 then
+                    TP(game.ReplicatedStorage.MOB['Bushido Ape [Lv. 5000]'].WorldPivot * CFrame.new(0, 0.5, 0))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoMonster then
+            pcall(function()
+                local v236 = false
+
+                if not (game:GetService('Workspace').Monster.Boss:FindFirstChild('Monster [Lv. 2500]') or game.Players.LocalPlayer.PlayerGui.MainGui.StarterFrame.Inventory_Frame.ScrollingFrameMaterial:FindFirstChild("Twilight's Orb")) then
+                    local v237, v238, v239 = ipairs(game.Workspace.Monster.Boss:GetChildren())
+
+                    while true do
+                        local v240
+
+                        v239, v240 = v237(v238, v239)
+
+                        if v239 == nil then
+                            break
+                        end
+                        if v240.Name == 'Shadow Master [Lv. 1650]' and (v240:FindFirstChild('Humanoid') and (v240:FindFirstChild('HumanoidRootPart') and v240.Humanoid.Health > 0)) then
+                            v236 = true
+
+                            repeat
+                                task.wait()
+                                TP(v240.HumanoidRootPart.CFrame * MethodFarm)
+                                EquipWeapon(WeaponFarm)
+                            until not _G.Settings.Boss.AutoMonster or (not v240.Parent or v240.Humanoid.Health <= 0)
+                        end
+                    end
+
+                    if game.Players.LocalPlayer.CurrentQuest.Value ~= 'Kill 1 Shadow Master' then
+                        game:GetService('ReplicatedStorage').Chest.Remotes.Functions.Quest:InvokeServer(unpack({
+                            'take',
+                            'Kill 1 Shadow Master',
+                        }))
+                    end
+                end
+                if not v236 then
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-2846, 239, 4283)
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Main.PassiveTree then
+            pcall(function()
+                game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Workspace.AllNPC.PassiveTree.CFrame
+
+                game:GetService('ReplicatedStorage').Chest.Remotes.Functions.EtcFunction:InvokeServer(unpack({
+                    'Blessing Passive',
+                    {},
+                }))
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoOden then
+            pcall(function()
+                local v241, v242, v243 = ipairs(game.Workspace.Monster.Boss:GetChildren())
+                local v244 = false
+
+                while true do
+                    local v245
+
+                    v243, v245 = v241(v242, v243)
+
+                    if v243 == nil then
+                        break
+                    end
+                    if v245.Name == 'King Samurai [Lv. 3500]' and (v245:FindFirstChild('Humanoid') and (v245:FindFirstChild('HumanoidRootPart') and v245.Humanoid.Health > 0)) then
+                        v244 = true
+
+                        repeat
+                            task.wait()
+                            TP(v245.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoOden or (not v245.Parent or v245.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v244 then
+                    TP(game.ReplicatedStorage.MOB['King Samurai [Lv. 3500]'].WorldPivot * CFrame.new(0, 0.5, 0))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoBigmom then
+            pcall(function()
+                local v246, v247, v248 = ipairs(game.Workspace.Monster.Boss:GetChildren())
+                local v249 = false
+
+                while true do
+                    local v250
+
+                    v248, v250 = v246(v247, v248)
+
+                    if v248 == nil then
+                        break
+                    end
+                    if v250.Name == 'Ms. Mother [Lv. 7500]' and (v250:FindFirstChild('Humanoid') and (v250:FindFirstChild('HumanoidRootPart') and v250.Humanoid.Health > 0)) then
+                        v249 = true
+
+                        repeat
+                            task.wait()
+                            TP(v250.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoBigmom or (not v250.Parent or v250.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v249 then
+                    TP(game.ReplicatedStorage.MOB['Ms. Mother [Lv. 7500]'].WorldPivot * CFrame.new(0, 0.5, 0))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoJack then
+            pcall(function()
+                local v251, v252, v253 = ipairs(game.Workspace.Monster.Boss:GetChildren())
+                local v254 = false
+
+                while true do
+                    local v255
+
+                    v253, v255 = v251(v252, v253)
+
+                    if v253 == nil then
+                        break
+                    end
+                    if v255.Name == 'Jack o lantern [Lv. 10000]' and (v255:FindFirstChild('Humanoid') and (v255:FindFirstChild('HumanoidRootPart') and v255.Humanoid.Health > 0)) then
+                        v254 = true
+
+                        repeat
+                            task.wait()
+                            TP(v255.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoJack or (not v255.Parent or v255.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v254 then
+                    if not (game.ReplicatedStorage.MOB:FindFirstChild('Jack o lantern [Lv. 10000]') or game.Workspace.Monster.Boss:FindFirstChild('Jack o lantern [Lv. 10000]')) then
+                        TP(game.Workspace.AllNPC.SummonJackolantern.CFrame)
+
+                        local v256, v257, v258 = pairs(game.Players.LocalPlayer.PlayerGui:GetDescendants())
+
+                        while true do
+                            local v259
+
+                            v258, v259 = v256(v257, v258)
+
+                            if v258 == nil then
+                                break
+                            end
+                            if v259.Name == 'Dialogue' then
+                                v259.Accept.Size = UDim2.new(0, 10000, 0, 10000)
+                                v259.Accept.Position = UDim2.new(-2, 0, -5, 0)
+                                v259.Accept.ImageTransparency = 1
+                            end
+                        end
+
+                        game:GetService('VirtualUser'):Button1Down(Vector2.new(50, 50))
+                        game:GetService('VirtualUser'):Button1Up(Vector2.new(50, 50))
+                    end
+
+                    TP(game.ReplicatedStorage.MOB['Jack o lantern [Lv. 10000]'].WorldPivot * CFrame.new(0, 0.5, 0))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoLordSaber then
+            pcall(function()
+                local v260, v261, v262 = ipairs(game.Workspace.Monster.Boss:GetChildren())
+                local v263 = false
+
+                while true do
+                    local v264
+
+                    v262, v264 = v260(v261, v262)
+
+                    if v262 == nil then
+                        break
+                    end
+                    if v264.Name == 'Lord of Saber [Lv. 8500]' and (v264:FindFirstChild('Humanoid') and (v264:FindFirstChild('HumanoidRootPart') and v264.Humanoid.Health > 0)) then
+                        v263 = true
+
+                        repeat
+                            task.wait()
+                            TP(v264.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoLordSaber or (not v264.Parent or v264.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v263 then
+                    TP(game.ReplicatedStorage.MOB['Lord of Saber [Lv. 8500]'].WorldPivot * CFrame.new(0, 0.5, 0))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoGhost then
+            pcall(function()
+                local v265, v266, v267 = pairs(game:GetService('Workspace').GhostMonster:GetChildren())
+
+                while true do
+                    local v268
+
+                    v267, v268 = v265(v266, v267)
+
+                    if v267 == nil then
+                        break
+                    end
+                    if v268.Name == 'Ghost Ship' and (v268:FindFirstChild('Humanoid') and (v268:FindFirstChild('HumanoidRootPart') and v268.Humanoid.Health > 0)) then
+                        repeat
+                            task.wait()
+                            TP(v268.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoGhost or (not v268.Parent or v268.Humanoid.Health <= 0)
+                    end
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoGhost then
+            pcall(function()
+                local _HumanoidRootPart2 = game.Players.LocalPlayer.Character.HumanoidRootPart
+
+                if game:GetService('Workspace'):FindFirstChild('Chest1') then
+                    wait(0.4)
+
+                    _HumanoidRootPart2.CFrame = game:GetService('Workspace').Chest1.RootPart.CFrame
+                end
+                if game:GetService('Workspace'):FindFirstChild('Chest2') then
+                    wait(0.4)
+
+                    _HumanoidRootPart2.CFrame = game:GetService('Workspace').Chest2.RootPart.CFrame
+                end
+                if game:GetService('Workspace'):FindFirstChild('Chest3') then
+                    wait(0.3)
+
+                    _HumanoidRootPart2.CFrame = game:GetService('Workspace').Chest3.RootPart.CFrame
+                end
+                if game:GetService('Workspace'):FindFirstChild('Chest4') then
+                    wait(0.2)
+
+                    _HumanoidRootPart2.CFrame = game:GetService('Workspace').Chest4.RootPart.CFrame
+                end
+                if game:GetService('Workspace'):FindFirstChild('Chest5') then
+                    wait(0.1)
+
+                    _HumanoidRootPart2.CFrame = game:GetService('Workspace').Chest5.RootPart.CFrame
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoHydraKing then
+            pcall(function()
+                local v270, v271, v272 = pairs(game:GetService('Workspace').SeaMonster:GetChildren())
+                local v273 = false
+
+                while true do
+                    local v274
+
+                    v272, v274 = v270(v271, v272)
+
+                    if v272 == nil then
+                        break
+                    end
+                    if v274.Name == 'HydraSeaKing' and (v274:FindFirstChild('Humanoid') and (v274:FindFirstChild('HumanoidRootPart') and v274.Humanoid.Health > 0)) then
+                        v273 = true
+
+                        repeat
+                            task.wait()
+                            TP(v274.RootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoSeaBeast or (not v274.Parent or v274.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v273 then
+                    TPHDIsland()
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoSkullKing then
+            pcall(function()
+                local v275, v276, v277 = pairs(game:GetService('Workspace').SeaMonster:GetChildren())
+                local v278 = false
+
+                while true do
+                    local v279
+
+                    v277, v279 = v275(v276, v277)
+
+                    if v277 == nil then
+                        break
+                    end
+                    if v279.Name == 'Skull King' and (v279:FindFirstChild('Humanoid') and (v279:FindFirstChild('HumanoidRootPart') and v279.Humanoid.Health > 0)) then
+                        v278 = true
+
+                        repeat
+                            task.wait()
+                            TP(v279.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoSkullKing or (not v279.Parent or v279.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v278 then
+                    TP(game.Workspace.AllNPC.SummonJackolantern.CFrame)
+                end
+            end)
+        end
+    end
+end)
+
+function TPHDIsland()
+    local v280, v281, v282 = pairs(game.Workspace.Island:GetChildren())
+
+    while true do
+        local v283
+
+        v282, v283 = v280(v281, v282)
+
+        if v282 == nil then
+            break
+        end
+        if not string.find(v283.Name, 'Chest') then
+            local _HumanoidRootPart3 = game.Players.LocalPlayer.Character.HumanoidRootPart
+
+            if game:GetService('Workspace').Island:FindFirstChild('Sea King Water') then
+                _HumanoidRootPart3.CFrame = game:GetService('Workspace').Island['Sea King Water'].Main.CFrame * CFrame.new(0, 120, 0)
+            elseif game:GetService('Workspace').Island:FindFirstChild('Sea King Thunder') then
+                _HumanoidRootPart3.CFrame = game:GetService('Workspace').Island['Sea King Thunder'].Main.CFrame * CFrame.new(0, 120, 0)
+            elseif game:GetService('Workspace').Island:FindFirstChild('Sea King Lava') then
+                _HumanoidRootPart3.CFrame = game:GetService('Workspace').Island['Sea King Lava'].Main.CFrame * CFrame.new(0, 120, 0)
+            end
+        end
+    end
+end
+
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoHydraKing then
+            pcall(function()
+                if not game:GetService('Workspace').SeaMonster:FindFirstChild('HydraSeaKing') then
+                    local _HumanoidRootPart4 = game.Players.LocalPlayer.Character.HumanoidRootPart
+                    local _Island = game:GetService('Workspace').Island
+
+                    if _Island:FindFirstChild('Sea King Water') or (_Island:FindFirstChild('Sea King Thunder') or _Island:FindFirstChild('Sea King Lava')) then
+                        local v287, v288, v289 = pairs(game.Workspace.Island:GetChildren())
+
+                        while true do
+                            local v290
+
+                            v289, v290 = v287(v288, v289)
+
+                            if v289 == nil then
+                                break
+                            end
+                            if string.find(v290.Name, 'Chest') then
+                                _HumanoidRootPart4.CFrame = v290.RootPart.CFrame * CFrame.new(0, 2, 0)
+                            end
+                        end
+                    end
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoSeaBeast then
+            pcall(function()
+                local v291, v292, v293 = pairs(game:GetService('Workspace').SeaMonster:GetChildren())
+                local v294 = false
+
+                while true do
+                    local v295
+
+                    v293, v295 = v291(v292, v293)
+
+                    if v293 == nil then
+                        break
+                    end
+                    if v295.Name == 'SeaKing' and (v295:FindFirstChild('Humanoid') and (v295:FindFirstChild('HumanoidRootPart') and v295.Humanoid.Health > 0)) then
+                        v294 = true
+
+                        repeat
+                            task.wait()
+                            TP(v295.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoSeaBeast or (not v295.Parent or v295.Humanoid.Health <= 0)
+                    end
+                end
+
+                if not v294 then
+                    TPGAYIsland()
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait(5) do
+        if _G.Settings.Shop.AutoBuy then
+            pcall(function()
+                local v296 = {
+                    _G.Settings.Shop.BuyFruitInShop,
+                }
+
+                game:GetService('ReplicatedStorage').Chest.Remotes.Functions.BuyFruitStock:InvokeServer(unpack(v296))
+            end)
+        end
+    end
+end)
+
+function TPGAYIsland()
+    local _HumanoidRootPart5 = game.Players.LocalPlayer.Character.HumanoidRootPart
+
+    if game:GetService('Workspace').Island:FindFirstChild('Legacy Island1') then
+        _HumanoidRootPart5.CFrame = game:GetService('Workspace').Island:FindFirstChild('Legacy Island1').ChestSpawner.CFrame
+    elseif game:GetService('Workspace').Island:FindFirstChild('Legacy Island2') then
+        _HumanoidRootPart5.CFrame = game:GetService('Workspace').Island:FindFirstChild('Legacy Island2').ChestSpawner.CFrame
+    elseif game:GetService('Workspace').Island:FindFirstChild('Legacy Island3') then
+        _HumanoidRootPart5.CFrame = game:GetService('Workspace').Island:FindFirstChild('Legacy Island3').ChestSpawner.CFrame
+    elseif game:GetService('Workspace').Island:FindFirstChild('Legacy Island4') then
+        _HumanoidRootPart5.CFrame = game:GetService('Workspace').Island:FindFirstChild('Legacy Island4').ChestSpawner.CFrame
+    end
+end
+
+spawn(function()
+    while wait() do
+        if _G.Settings.Boss.AutoMonster then
+            pcall(function()
+                local v298, v299, v300 = ipairs(game.Workspace.Monster.Boss:GetChildren())
+                local v301 = false
+
+                while true do
+                    local v302
+
+                    v300, v302 = v298(v299, v300)
+
+                    if v300 == nil then
+                        break
+                    end
+                    if v302.Name == 'Monster [Lv. 2500]' and (v302:FindFirstChild('Humanoid') and (v302:FindFirstChild('HumanoidRootPart') and v302.Humanoid.Health > 0)) then
+                        v301 = true
+
+                        repeat
+                            task.wait()
+                            TP(v302.HumanoidRootPart.CFrame * MethodFarm)
+                            EquipWeapon(WeaponFarm)
+                        until not _G.Settings.Boss.AutoMonster or (not v302.Parent or v302.Humanoid.Health <= 0)
+                    end
+                end
+
+                if game.Players.LocalPlayer.PlayerGui.MainGui.StarterFrame.Inventory_Frame.ScrollingFrameMaterial:FindFirstChild("Twilight's Orb").Amount ~= 'X0' then
+                    local v303 = {
+                        workspace.AllNPC.SummonOrcLord,
+                    }
+
+                    game:GetService('ReplicatedStorage').Chest.Remotes.Functions.CheckQuest:InvokeServer(unpack(v303))
+
+                    local v304, v305, v306 = pairs(game.Players.LocalPlayer.PlayerGui:GetDescendants())
+
+                    while true do
+                        local v307
+
+                        v306, v307 = v304(v305, v306)
+
+                        if v306 == nil then
+                            break
+                        end
+                        if v307.Name == 'Dialogue' then
+                            v307.Accept.Size = UDim2.new(0, 10000, 0, 10000)
+                            v307.Accept.Position = UDim2.new(-2, 0, -5, 0)
+                            v307.Accept.ImageTransparency = 1
+                        end
+                    end
+
+                    game:GetService('VirtualUser'):Button1Down(Vector2.new(50, 50))
+                    game:GetService('VirtualUser'):Button1Up(Vector2.new(50, 50))
+
+                    game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game:GetService('Workspace').Island['K - Zombie Island'].SummonAltar.Handle.CFrame * CFrame.new(0, -1, 1)
+                end
+                if not v301 then
+                    TP(game.ReplicatedStorage.MOB['Monster [Lv. 2500]'].WorldPivot * CFrame.new(0, 0.5, 0))
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait(2) do
+        if _G.Settings.Config.BusoHaki then
+            pcall(function()
+                if not workspace.CharacterWorkshop:FindFirstChild(game.Players.LocalPlayer.Name .. 'ArmamentGroup') then
+                    game:GetService('ReplicatedStorage').Chest.Remotes.Events.Armament:FireServer()
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Config.KenHaki then
+            pcall(function()
+                if workspace.PlayerCharacters[game.Players.LocalPlayer.Name].Services.KenOpen.Value == false then
+                    game:GetService('ReplicatedStorage').Chest.Remotes.Functions.KenEvent:InvokeServer()
+                end
+            end)
+        end
+    end
+end)
+spawn(function()
+    while wait() do
+        if _G.Settings.Teleport.AutoStat and game.Players.LocalPlayer.PlayerStats.Points.Value > 1 then
+            if _G.Settings.Teleport.SelectStat ~= 'Melee, Defense' then
+                if _G.Settings.Teleport.SelectStat ~= 'Sword, Defense' then
+                    if _G.Settings.Teleport.SelectStat ~= 'Fruit, Defense' then
+                        if _G.Settings.Teleport.SelectStat ~= 'Melee' then
+                            if _G.Settings.Teleport.SelectStat ~= 'Defense' then
+                                if _G.Settings.Teleport.SelectStat ~= 'Sword' then
+                                    if _G.Settings.Teleport.SelectStat == 'Fruit' then
+                                        Stat('Fruit')
+                                    end
+                                else
+                                    Stat('Sword')
+                                end
+                            else
+                                Stat('Defense')
+                            end
+                        else
+                            Stat('Melee')
+                        end
+                    else
+                        Stat('Fruit')
+                        wait(0.2)
+                        Stat('Defense')
+                    end
+                else
+                    Stat('Sword')
+                    wait(0.2)
+                    Stat('Defense')
+                end
+            else
+                Stat('Melee')
+                wait(0.2)
+                Stat('Defense')
+            end
+        end
+    end
+end)
+
+local _VirtualUser = game:GetService('VirtualUser')
+
+game.Players.LocalPlayer.Idled:Connect(function()
+    _VirtualUser:Button2Down(Vector2.new(0, 0), workspace.CurrentCamera.CFrame)
+    task.wait(0.25)
+    _VirtualUser:Button2Up(Vector2.new(0, 0), workspace.CurrentCamera.CFrame)
+end)
+
+local u309 = loadstring(game:HttpGet('https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua'))()
+local v310 = loadstring(game:HttpGet('https://raw.githubusercontent.com/dawid-scripts/Fluent/master/Addons/SaveManager.lua'))()
+local v311 = loadstring(game:HttpGet('https://raw.githubusercontent.com/dawid-scripts/Fluent/master/Addons/InterfaceManager.lua'))()
+local v312 = u309:CreateWindow({
+    Title = 'NducHub |V1,
+    SubTitle = 'By Nduc',
+    TabWidth = 160,
+    Size = UDim2.fromOffset(480, 360),
+    Acrylic = true,
+    Theme = 'Darker',
+    MinimizeKey = Enum.KeyCode.F15,
+})
+local v313 = {
+    MainTab = v312:AddTab({
+        Title = 'Farm/Main',
+        Icon = 'swords',
+    }),
+    BossTab = v312:AddTab({
+        Title = 'Boss/Sea Event',
+        Icon = 'skull',
+    }),
+    RaidTab = v312:AddTab({
+        Title = 'Raid',
+        Icon = 'bar-chart',
+    }),
+    TeleTab = v312:AddTab({
+        Title = 'Teleport/Stats',
+        Icon = 'map-pin',
+    }),
+    ShopTab = v312:AddTab({
+        Title = 'Shop/Fruits',
+        Icon = 'box',
+    }),
+    SetTab = v312:AddTab({
+        Title = 'Set/Config',
+        Icon = 'settings',
+    }),
+}
+local v314, v315, v316 = ipairs(game:GetService('CoreGui'):GetChildren())
+
+while true do
+    local v317, v318 = v314(v315, v316)
+
+    if v317 == nil then
+        break
+    end
+
+    v316 = v317
+
+    if v318.Name == 'ELGATO HUB ON/OFF' or v318.Name == 'ELGATO TIME' then
+        v318:Destroy()
+    end
+end
+
+local _ScreenGui2 = Instance.new('ScreenGui')
+local _ImageButton3 = Instance.new('ImageButton')
+local _UICorner6 = Instance.new('UICorner')
+local _TextLabel3 = Instance.new('TextLabel')
+
+_ScreenGui2.Name = 'ELGATO HUB ON/OFF'
+_ScreenGui2.Parent = game.CoreGui
+_ScreenGui2.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+UILock = true
+_ImageButton3.Parent = _ScreenGui2
+_ImageButton3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+_ImageButton3.BackgroundTransparency = 0
+_ImageButton3.BorderSizePixel = 0
+_ImageButton3.Position = UDim2.new(0.120833337, 0, 0.1152890813, 0)
+_ImageButton3.Size = UDim2.new(0, 47, 0, 47)
+_ImageButton3.Draggable = true
+_ImageButton3.Image = ''
+
+_ImageButton3.MouseButton1Down:connect(function()
+    game:GetService('VirtualInputManager'):SendKeyEvent(true, Enum.KeyCode.F15, false, game)
+    game:GetService('VirtualInputManager'):SendKeyEvent(false, Enum.KeyCode.F15, true, game)
+end)
+
+_UICorner6.Parent = _ImageButton3
+_TextLabel3.Parent = _ScreenGui2
+_TextLabel3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+_TextLabel3.BackgroundTransparency = 0.3
+_TextLabel3.BorderSizePixel = 0
+_TextLabel3.Position = UDim2.new(0.120833337, 0, 0.0602890813, 0)
+_TextLabel3.Size = UDim2.new(0, 250, 0, 25)
+_TextLabel3.Font = Enum.Font.FredokaOne
+_TextLabel3.Text = 'Server Time'
+_TextLabel3.TextColor3 = Color3.fromRGB(255, 255, 255)
+_TextLabel3.TextSize = 12
+_TextLabel3.TextWrapped = true
+
+Instance.new('UIGradient')
+spawn(function()
+    local u323 = tick()
+
+    while task.wait() do
+        pcall(function()
+            local v324 = tick() - u323
+
+            _TextLabel3.Text = 'TIME : ' .. math.floor(v324 / 3600) .. ':' .. math.floor(v324 % 3600 / 60) .. ':' .. math.floor(v324 % 60) .. ' | FPS: ' .. math.floor(workspace:GetRealPhysicsFPS()) .. ' | PING: ' .. game:GetService('Stats').Network.ServerStatsItem['Data Ping']:GetValueString()
+        end)
+    end
+end)
+v313.MainTab:AddParagraph({
+    Title = 'Farm Level | Farm Mob',
+    Content = '',
+})
+
+local u325 = v313.MainTab:AddParagraph({
+    Title = '',
+    Content = '',
+})
+
+spawn(function()
+    while wait() do
+        pcall(function()
+            CheckLv()
+            u325:SetTitle('Mon: ' .. Mon)
+            u325:SetDesc('Name Quest: ' .. NameQuest)
+            wait(1)
+        end)
+    end
+end)
+
+if u53 then
+    local u326 = v313.MainTab:AddParagraph({
+        Title = '',
+        Content = '',
+    })
+
+    spawn(function()
+        while wait() do
+            pcall(function()
+                if game:GetService('Lighting').Sky.MoonTextureId == 'rbxassetid://5250084176' then
+                    u326:SetTitle('Blood Moon Status: Spawned\u{2705}')
+                end
+                if game:GetService('Lighting').Sky.MoonTextureId == 'rbxassetid://5925619933' then
+                    u326:SetTitle('Blood Moon Status: Not Spawned\u{274c}')
+                end
+            end)
+        end
+    end)
+end
+
+local v327 = workspace.Monster:GetChildren()
+local v328 = game:GetService('ReplicatedStorage'):WaitForChild('MOB'):GetChildren()
+local v329, v330, v331 = ipairs(v327)
+local v332 = {}
+
+while true do
+    local v333
+
+    v331, v333 = v329(v330, v331)
+
+    if v331 == nil then
+        break
+    end
+
+    local v334 = v333:GetChildren()
+    local v335, v336, v337 = ipairs(v334)
+
+    while true do
+        local v338
+
+        v337, v338 = v335(v336, v337)
+
+        if v337 == nil then
+            break
+        end
+
+        local _Name2 = v338.Name
+
+        if _Name2 and (not table.find(v332, _Name2) and _Name2 ~= 'Value') then
+            table.insert(v332, _Name2)
+        end
+    end
+end
+
+local v340, v341, v342 = ipairs(v328)
+
+while true do
+    local v343
+
+    v342, v343 = v340(v341, v342)
+
+    if v342 == nil then
+        break
+    end
+
+    local _Name3 = v343.Name
+
+    if _Name3 and (not table.find(v332, _Name3) and _Name3 ~= 'Value') then
+        table.insert(v332, _Name3)
+    end
+end
+
+v313.MainTab:AddDropdown('Dropdown', {
+    Title = 'Select Mob',
+    Values = v332,
+    Default = _G.Settings.Main.SelectMob,
+    Callback = function(p345)
+        _G.Settings.Main.SelectMob = p345
+
+        SaveSettings()
+    end,
+})
+v313.MainTab:AddToggle('', {
+    Title = 'Auto Farm Mob',
+    Default = _G.Settings.Main.AutoFarmMob,
+}):OnChanged(function(p346)
+    _G.Settings.Main.AutoFarmMob = p346
+
+    SaveSettings()
+end)
+v313.MainTab:AddToggle('', {
+    Title = 'Auto Farm Level',
+    Default = _G.Settings.Main.AutoFarm,
+}):OnChanged(function(p347)
+    _G.Settings.Main.AutoFarm = p347
+
+    SaveSettings()
+end)
+v313.MainTab:AddParagraph({
+    Title = 'Material',
+    Content = '',
+})
+
+if u51 then
+    v313.MainTab:AddToggle('', {
+        Title = 'Auto Farm Candy',
+        Default = _G.Settings.Main.AutoCandy1,
+    }):OnChanged(function(p348)
+        _G.Settings.Main.AutoCandy1 = p348
+
+        SaveSettings()
+    end)
+end
+if u52 then
+    v313.MainTab:AddToggle('', {
+        Title = 'Auto Farm Candy',
+        Default = _G.Settings.Main.AutoCandy2,
+    }):OnChanged(function(p349)
+        _G.Settings.Main.AutoCandy2 = p349
+
+        SaveSettings()
+    end)
+end
+if u53 then
+    v313.MainTab:AddToggle('', {
+        Title = 'Auto Farm Candy',
+        Default = _G.Settings.Main.AutoCandy3,
+    }):OnChanged(function(p350)
+        _G.Settings.Main.AutoCandy3 = p350
+
+        SaveSettings()
+    end)
+end
+
+v313.MainTab:AddParagraph({
+    Title = 'Farm Boss | Near Mob',
+    Content = '',
+})
+
+local v351 = workspace.Monster:GetChildren()
+local v352 = game:GetService('ReplicatedStorage'):WaitForChild('MOB'):GetChildren()
+local v353, v354, v355 = ipairs(v351)
+local v356 = {
+    'Anubis [Lv. 3150]',
+    'Ball Man [Lv. 850]',
+    'Bear Man [Lv. 2750]',
+    'Biscuit Man [Lv. 3250]',
+    'Bushido Ape [Lv. 5000]',
+    'Chaos Kraken',
+    'Cyborg Gorilla [Lv. 4375]',
+    'Dark Beard [Lv. 3475]',
+    'Deepsea Crusher',
+    'Deepsea Tyrant, Karkul',
+    'Devastate [Lv. 3725]',
+    'Dragon [Lv. 5000]',
+    'Drakenfyr the Inferno King',
+    'Duke [Lv. 2550]',
+    'Elite Skeleton [Lv. 3100]',
+    'Eldritch Crab',
+    'Electro Abyss Warrior [Lv. 4600]',
+    'Expert Swordman [Lv. 3000]',
+    'Fugitive [Lv. 4050]',
+    'Floffy [Lv. 3775]',
+    'Gazelle Man [Lv. 2350]',
+    'Ghost Ship',
+    'Hefty [Lv. 3550]',
+    'Hydra I',
+    'Inferno Diver [Lv. 4650]',
+    'Jack o lantern [Lv. 10000]',
+    'Joey [Lv. 3000]',
+    'King Samurai I',
+    'Kraken Tentacle',
+    'Leader [Lv. 1100]',
+    'Lomeo [Lv. 3675]',
+    'Lord of Saber [Lv. 8500]',
+    'Lucidus [Lv. 3575]',
+    'Magician [Lv. 2600]',
+    'Meji [Lv. 2850]',
+    'Monster [Lv. 2500]',
+    'Ms. Mother [Lv. 7500]',
+    'Octoros the Deepsea Enforcer',
+    'Ocean Gladiator [Lv. 4500]',
+    'Pharaoh [Lv. 3175]',
+    'Prince Aria [Lv. 3700]',
+    'Quake Woman [Lv. 1925]',
+    'Ripcurrent Raider [Lv. 4400]',
+    'Ryu [Lv. 3975]',
+    'Sally [Lv. 3450]',
+    'Samurai Soul [Lv. 7500]',
+    'Sea King',
+    'Shadow Master [Lv. 1650]',
+    'Shadowthorn Cruelty',
+    'Skull King',
+    'Sunken Vessel [Lv. 3225]',
+    'Supreme Swordman [Lv. 3425]',
+    'Tempest Tidebreaker [Lv. 4700]',
+    'The Crimson Demon [Lv. 3375]',
+    'The Ice King [Lv. 3350]',
+    'The deep one [Lv. 4200]',
+    'Tidal Warrior [Lv. 4450]',
+    'True Karate Fishman [Lv. 1850]',
+    'Violet Samurai [Lv. 2500]',
+    'Voidpull Adept',
+    'Wolf [Lv. 1250]',
+}
+local v357 = {}
+
+while true do
+    local v358
+
+    v355, v358 = v353(v354, v355)
+
+    if v355 == nil then
+        break
+    end
+
+    local v359 = v358:GetChildren()
+    local v360, v361, v362 = ipairs(v359)
+
+    while true do
+        local v363, v364 = v360(v361, v362)
+
+        if v363 == nil then
+            break
+        end
+
+        v362 = v363
+
+        local _Name4 = v364.Name
+
+        if _Name4 and (table.find(v356, _Name4) and not table.find(v357, _Name4)) then
+            table.insert(v357, _Name4)
+        end
+    end
+end
+
+local v366, v367, v368 = ipairs(v352)
+
+while true do
+    local v369, v370 = v366(v367, v368)
+
+    if v369 == nil then
+        break
+    end
+
+    v368 = v369
+
+    local _Name5 = v370.Name
+
+    if _Name5 and (table.find(v356, _Name5) and not table.find(v357, _Name5)) then
+        table.insert(v357, _Name5)
+    end
+end
+
+v313.MainTab:AddDropdown('Dropdown', {
+    Title = 'Select Boss',
+    Values = v357,
+    Default = _G.Settings.Main.SelectBoss,
+    Callback = function(p372)
+        _G.Settings.Main.SelectBoss = p372
+
+        SaveSettings()
+    end,
+})
+v313.MainTab:AddToggle('', {
+    Title = 'Auto Farm Boss',
+    Default = _G.Settings.Main.AutoFarmBoss,
+}):OnChanged(function(p373)
+    _G.Settings.Main.AutoFarmBoss = p373
+
+    SaveSettings()
+end)
+v313.MainTab:AddToggle('', {
+    Title = 'Auto Farm Near',
+    Default = _G.Settings.Main.FarmNear,
+}):OnChanged(function(p374)
+    _G.Settings.Main.FarmNear = p374
+
+    SaveSettings()
+end)
+v313.MainTab:AddParagraph({
+    Title = 'Passive Tree',
+    Content = '',
+})
+v313.MainTab:AddToggle('', {
+    Title = 'Auto Collect Passive Tree',
+    Default = _G.Settings.Main.PassiveTree,
+}):OnChanged(function(p375)
+    _G.Settings.Main.PassiveTree = p375
+
+    SaveSettings()
+end)
+v313.MainTab:AddParagraph({
+    Title = 'Farm Minion',
+    Content = '',
+})
+v313.MainTab:AddToggle('', {
+    Title = 'Auto Farm Minion',
+    Default = _G.Settings.Main.Minion,
+}):OnChanged(function(p376)
+    _G.Settings.Main.Minion = p376
+
+    SaveSettings()
+end)
+v313.MainTab:AddToggle('', {
+    Title = 'Auto Open Chest',
+    Default = _G.Settings.Main.ChestMinion,
+}):OnChanged(function(p377)
+    _G.Settings.Main.ChestMinion = p377
+
+    SaveSettings()
+end)
+
+local _PlayerStats2 = game.Players.LocalPlayer.PlayerStats
+local u379 = v313.TeleTab:AddParagraph({
+    Title = '',
+    Content = '',
+})
+
+spawn(function()
+    while wait() do
+        pcall(function()
+            u379:SetTitle('Stats Points: ' .. _PlayerStats2.Points.Value)
+            u379:SetDesc('Melee: ' .. _PlayerStats2.Melee.Value .. ' / Defense: ' .. _PlayerStats2.Defense.Value .. ' / Sword: ' .. _PlayerStats2.sword.Value .. ' / Fruit: ' .. _PlayerStats2.DF.Value)
+            wait(1)
+        end)
+    end
+end)
+v313.TeleTab:AddDropdown('Dropdown', {
+    Title = 'Select Stats',
+    Values = {
+        'Melee, Defense',
+        'Sword, Defense',
+        'Fruit, Defense',
+        'Melee',
+        'Defense',
+        'Sword',
+        'Fruit',
+    },
+    Default = _G.Settings.Teleport.SelectStat,
+    Callback = function(p380)
+        _G.Settings.Teleport.SelectStat = p380
+
+        SaveSettings()
+    end,
+})
+v313.TeleTab:AddToggle('', {
+    Title = 'Auto Stats',
+    Default = _G.Settings.Teleport.AutoStat,
+}):OnChanged(function(p381)
+    _G.Settings.Teleport.AutoStat = p381
+end)
+v313.TeleTab:AddParagraph({
+    Title = 'Teleport Island',
+    Content = '',
+})
+
+local v382, v383, v384 = pairs(game.Workspace.SpawnPoints:GetChildren())
+local v385 = {}
+
+while true do
+    local v386
+
+    v384, v386 = v382(v383, v384)
+
+    if v384 == nil then
+        break
+    end
+
+    table.insert(v385, v386.Name)
+end
+
+v313.TeleTab:AddDropdown('Dropdown', {
+    Title = 'Select Island',
+    Values = v385,
+    Default = _G.Settings.Teleport.SelectIsland,
+    Callback = function(p387)
+        _G.Settings.Teleport.SelectIsland = p387
+
+        SaveSettings()
+    end,
+})
+v313.TeleTab:AddButton({
+    Title = 'Teleport to Selected Island',
+    Description = '',
+    Callback = function()
+        local _SelectIsland = _G.Settings.Teleport.SelectIsland
+
+        TP(game.Workspace.SpawnPoints[_SelectIsland].CFrame)
+    end,
+})
+v313.TeleTab:AddParagraph({
+    Title = 'Teleport NPC',
+    Content = '',
+})
+
+local function u394()
+    local v389, v390, v391 = ipairs(workspace.AllNPC:GetChildren())
+    local v392 = {}
+
+    while true do
+        local v393
+
+        v391, v393 = v389(v390, v391)
+
+        if v391 == nil then
+            break
+        end
+        if v393:IsA('Part') and not (v393.Name:match('^SetSpawn') or (v393.Name:match('^BuyShips') or (v393.Name:match('^Daily QuestLvl') or v393.Name:match('^Sword Shop')))) then
+            table.insert(v392, v393.Name)
+        end
+    end
+
+    ModelsDropdown:SetValues(v392)
+end
+
+ModelsDropdown = v313.TeleTab:AddDropdown('NpcDropdown', {
+    Title = 'Select NPC',
+    Values = {},
+    Multi = false,
+})
+
+v313.TeleTab:AddButton({
+    Title = 'Update Dropdown',
+    Description = 'Refresh the list',
+    Callback = function()
+        u394()
+    end,
+})
+u394()
+v313.TeleTab:AddButton({
+    Title = 'Teleport to Selected Npc',
+    Description = 'Teleport To Npc',
+    Callback = function()
+        local _Value = ModelsDropdown.Value
+
+        if _Value then
+            local v396 = workspace.AllNPC:FindFirstChild(_Value)
+
+            if v396 and v396:IsA('Part') then
+                local _Position = v396.Position
+
+                game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(_Position)
+            else
+                warn('Selected NPC is invalid for teleporting.')
+            end
+        end
+    end,
+})
+v313.ShopTab:AddParagraph({
+    Title = 'Fruit Ramdom',
+    Content = '',
+})
+v313.ShopTab:AddDropdown('Dropdown', {
+    Title = 'Select Key',
+    Values = {
+        'Copper Key',
+        'Iron Key',
+        'Gold Key',
+        'Platinum Key',
+    },
+    Default = _G.Settings.Shop.SelectKey,
+    Callback = function(p398)
+        _G.Settings.Shop.SelectKey = p398
+
+        SaveSettings()
+    end,
+})
+v313.ShopTab:AddDropdown('Dropdown', {
+    Title = 'Open',
+    Values = {
+        'Open1',
+        'Open10',
+    },
+    Default = _G.Settings.Shop.SelectOpen,
+    Callback = function(p399)
+        _G.Settings.Shop.SelectOpen = p399
+
+        SaveSettings()
+    end,
+})
+v313.ShopTab:AddToggle('', {
+    Title = 'Auto Buy Key',
+    Default = _G.Settings.Shop.BuyChest,
+}):OnChanged(function(p400)
+    _G.Settings.Shop.BuyChest = p400
+
+    SaveSettings()
+end)
+v313.ShopTab:AddToggle('', {
+    Title = 'Auto Ramdom Fruit',
+    Default = _G.Settings.Shop.RamdomFruit,
+}):OnChanged(function(p401)
+    _G.Settings.Shop.RamdomFruit = p401
+
+    SaveSettings()
+end)
+v313.ShopTab:AddParagraph({
+    Title = 'Fruit Collect',
+    Content = '',
+})
+
+local v402, v403, v404 = pairs(game.Players.LocalPlayer.PlayerGui.MainGui.StarterFrame.FruitFrame.ScrollingFrame:GetChildren())
+local v405 = {}
+
+while true do
+    local v406, v407 = v402(v403, v404)
+
+    if v406 == nil then
+        break
+    end
+
+    v404 = v406
+
+    if v407.Name ~= 'UIGridLayout' then
+        table.insert(v405, v407.Name)
+    end
+end
+
+v313.ShopTab:AddDropdown('Dropdown', {
+    Title = 'Select Fruit',
+    Values = v405,
+    Default = _G.Settings.Shop.BuyFruitInShop,
+    Callback = function(p408)
+        _G.Settings.Shop.BuyFruitInShop = p408
+
+        SaveSettings()
+    end,
+})
+v313.ShopTab:AddToggle('', {
+    Title = 'Auto Buy Selected Fruit',
+    Default = _G.Settings.Shop.AutoBuy,
+}):OnChanged(function(p409)
+    _G.Settings.Shop.AutoBuy = p409
+
+    SaveSettings()
+end)
+v313.ShopTab:AddToggle('', {
+    Title = 'Auto Store Fruit',
+    Default = _G.Settings.Shop.AutoStore,
+}):OnChanged(function(p410)
+    _G.Settings.Shop.AutoStore = p410
+
+    SaveSettings()
+end)
+v313.ShopTab:AddToggle('', {
+    Title = 'Auto Collect Fruit',
+    Default = _G.Settings.Shop.TPFruit,
+}):OnChanged(function(p411)
+    _G.Settings.Shop.TPFruit = p411
+
+    SaveSettings()
+end)
+v313.ShopTab:AddParagraph({
+    Title = 'Armament Shade',
+    Content = '',
+})
+
+HakiColorlist = {
+    'White',
+    'Lime',
+    'Green',
+    'Yellow',
+    'Carmine',
+    'Fuchia',
+    'Ultramarine',
+    'Azure',
+    'Apricot',
+    'Indigo',
+    'Arc',
+}
+
+v313.ShopTab:AddDropdown('Dropdown', {
+    Title = 'Select Armament Shade',
+    Values = HakiColorlist,
+    Default = _G.Settings.Shop.SelectHaki,
+    Callback = function(p412)
+        _G.Settings.Shop.SelectHaki = p412
+
+        SaveSettings()
+    end,
+})
+v313.ShopTab:AddButton({
+    Title = 'Change Armament Shade',
+    Description = '',
+    Callback = function()
+        game:GetService('Players').LocalPlayer.PlayerStats.ArmamentColor.Value = _G.Settings.Shop.SelectHaki
+    end,
+})
+v313.SetTab:AddParagraph({
+    Title = 'Setting Auto Farm',
+    Content = '',
+})
+v313.SetTab:AddDropdown('Dropdown', {
+    Title = 'Weapon',
+    Values = {
+        'Melee',
+        'Sword',
+        'Fruit',
+    },
+    Default = _G.Settings.Config.SelectWeapon,
+    Callback = function(p413)
+        _G.Settings.Config.SelectWeapon = p413
+
+        SaveSettings()
+    end,
+})
+v313.SetTab:AddDropdown('Dropdown', {
+    Title = 'Method',
+    Values = {
+        'Behind',
+        'Below',
+        'Upper',
+    },
+    Default = _G.Settings.Config.SelectMethod,
+    Callback = function(p414)
+        _G.Settings.Config.SelectMethod = p414
+
+        SaveSettings()
+    end,
+})
+v313.SetTab:AddSlider('', {
+    Title = 'Distance',
+    Description = '',
+    Default = _G.Settings.Config.DistanceMon,
+    Min = 0,
+    Max = 50,
+    Rounding = 1,
+    Callback = function(p415)
+        _G.Settings.Config.DistanceMon = p415
+
+        SaveSettings()
+    end,
+})
+v313.SetTab:AddToggle('', {
+    Title = 'Bring Mob',
+    Default = _G.Settings.Config.BringMob,
+}):OnChanged(function(p416)
+    _G.Settings.Config.BringMob = p416
+
+    SaveSettings()
+end)
+v313.SetTab:AddToggle('', {
+    Title = 'Buso Haki',
+    Default = _G.Settings.Config.BusoHaki,
+}):OnChanged(function(p417)
+    _G.Settings.Config.BusoHaki = p417
+
+    SaveSettings()
+end)
+v313.SetTab:AddToggle('', {
+    Title = 'Ken Haki',
+    Default = _G.Settings.Config.KenHaki,
+}):OnChanged(function(p418)
+    _G.Settings.Config.KenHaki = p418
+
+    SaveSettings()
+end)
+v313.SetTab:AddParagraph({
+    Title = 'Config Skills',
+    Content = '',
+})
+v313.SetTab:AddDropdown('Dropdown', {
+    Title = 'Select Skill',
+    Values = {
+        'Z',
+        'Z,X',
+        'Z,X,C',
+        'Z,X,C,V',
+        'Z,X,C,V,E',
+    },
+    Default = _G.Settings.Config.SelectSkill,
+    Callback = function(p419)
+        _G.Settings.Config.SelectSkill = p419
+
+        SaveSettings()
+    end,
+})
+v313.SetTab:AddToggle('', {
+    Title = 'Auto Skill',
+    Default = _G.Settings.Config.AutoSkill,
+}):OnChanged(function(p420)
+    _G.Settings.Config.AutoSkill = p420
+
+    SaveSettings()
+end)
+v313.SetTab:AddParagraph({
+    Title = 'Misc',
+    Content = '',
+})
+v313.SetTab:AddButton({
+    Title = 'Server Hop',
+    Description = 'Hop Server rn',
+    Callback = function()
+        Hop()
+    end,
+})
+v313.SetTab:AddButton({
+    Title = 'Rejoin',
+    Description = 'Rejoin In the server',
+    Callback = function()
+        game:GetService('TeleportService'):TeleportToPlaceInstance(game.PlaceId, game.JobId, game.Players.LocalPlayer)
+    end,
+})
+v313.SetTab:AddButton({
+    Title = 'FPS Boost',
+    Description = 'Nerf Fps',
+    Callback = function()
+        local v421 = game
+        local _Workspace = v421.Workspace
+        local _Lighting = v421.Lighting
+        local _Terrain = _Workspace.Terrain
+
+        _Terrain.WaterWaveSize = 0
+        _Terrain.WaterWaveSpeed = 0
+        _Terrain.WaterReflectance = 0
+        _Terrain.WaterTransparency = 0
+        _Lighting.GlobalShadows = false
+        _Lighting.FogEnd = 9000000000
+        _Lighting.Brightness = 0
+        settings().Rendering.QualityLevel = 'Level01'
+
+        local v425, v426, v427 = pairs(v421:GetDescendants())
+        local v428 = true
+
+        while true do
+            local v429
+
+            v427, v429 = v425(v426, v427)
+
+            if v427 == nil then
+                break
+            end
+            if v429:IsA('Part') or (v429:IsA('Union') or v429:IsA('MeshPart')) then
+                v429.Material = 'Plastic'
+                v429.Reflectance = 0
+            elseif v429:IsA('Decal') and v428 then
+                v429.Transparency = 1
+            elseif v429:IsA('ParticleEmitter') or v429:IsA('Trail') then
+                v429.Lifetime = NumberRange.new(0)
+            end
+        end
+    end,
+})
+
+if u51 then
+    v313.BossTab:AddParagraph({
+        Title = 'Boss - Sea 1',
+        Content = '',
+    })
+    v313.BossTab:AddToggle('', {
+        Title = 'Auto Monster',
+        Default = _G.Settings.Boss.AutoMonster,
+    }):OnChanged(function(p430)
+        _G.Settings.Boss.AutoMonster = p430
+
+        SaveSettings()
+    end)
+    v313.BossTab:AddToggle('', {
+        Title = 'Auto Expert Swordman',
+        Default = _G.Settings.Boss.AutoLord,
+    }):OnChanged(function(p431)
+        _G.Settings.Boss.AutoLord = p431
+
+        SaveSettings()
+    end)
+end
+if u52 then
+    v313.BossTab:AddParagraph({
+        Title = 'Boss - Sea 2',
+        Content = '',
+    })
+
+    local u432 = v313.BossTab:AddParagraph({
+        Title = '',
+        Content = '',
+    })
+
+    spawn(function()
+        while wait() do
+            pcall(function()
+                if game.Players.LocalPlayer.PlayerGui.MainGui.StarterFrame.LegacyPoseFrame.SecondSea.SKImage.Visible == true then
+                    u432:SetTitle('Sea King/Ghost Ship Time')
+                    u432:SetDesc('Sea King: ' .. game.Players.LocalPlayer.PlayerGui.MainGui.StarterFrame.LegacyPoseFrame.SecondSea.SKTimeLabel.Text .. ' / Ghost Ship: ' .. game.Players.LocalPlayer.PlayerGui.MainGui.StarterFrame.LegacyPoseFrame.SecondSea.GSTimeLabel.Text)
+                end
+                if game.Players.LocalPlayer.PlayerGui.MainGui.StarterFrame.LegacyPoseFrame.SecondSea.HDImage.Visible == true then
+                    u432:SetTitle('Hydra King/Ghost Ship Time')
+                    u432:SetDesc('Hydra King: ' .. game.Players.LocalPlayer.PlayerGui.MainGui.StarterFrame.LegacyPoseFrame.SecondSea.SKTimeLabel.Text .. ' / Ghost Ship: ' .. game.Players.LocalPlayer.PlayerGui.MainGui.StarterFrame.LegacyPoseFrame.SecondSea.GSTimeLabel.Text)
+                end
+
+                wait(0.1)
+            end)
+        end
+    end)
+    v313.BossTab:AddToggle('', {
+        Title = 'Auto Dragon ',
+        Default = _G.Settings.Boss.AutoDragon,
+    }):OnChanged(function(p433)
+        _G.Settings.Boss.AutoDragon = p433
+
+        SaveSettings()
+    end)
+    v313.BossTab:AddToggle('', {
+        Title = 'Auto Hydra King',
+        Default = _G.Settings.Boss.AutoHydraKing,
+    }):OnChanged(function(p434)
+        _G.Settings.Boss.AutoHydraKing = p434
+
+        SaveSettings()
+    end)
+    v313.BossTab:AddToggle('', {
+        Title = 'Auto Ghost',
+        Default = _G.Settings.Boss.AutoGhost,
+    }):OnChanged(function(p435)
+        _G.Settings.Boss.AutoGhost = p435
+
+        SaveSettings()
+    end)
+    v313.BossTab:AddToggle('', {
+        Title = 'Auto Sea King',
+        Default = _G.Settings.Boss.AutoSeaBeast,
+    }):OnChanged(function(p436)
+        _G.Settings.Boss.AutoSeaBeast = p436
+
+        SaveSettings()
+    end)
+    v313.BossTab:AddToggle('', {
+        Title = 'Auto King Zamurai',
+        Default = _G.Settings.Boss.AutoOden,
+    }):OnChanged(function(p437)
+        _G.Settings.Boss.AutoOden = p437
+
+        SaveSettings()
+    end)
+    v313.BossTab:AddToggle('', {
+        Title = 'Auto Ms. Mother',
+        Default = _G.Settings.Boss.AutoBigmom,
+    }):OnChanged(function(p438)
+        _G.Settings.Boss.AutoBigmom = p438
+
+        SaveSettings()
+    end)
+    v313.BossTab:AddToggle('', {
+        Title = 'Auto Jack o lantern',
+        Default = _G.Settings.Boss.AutoJack,
+    }):OnChanged(function(p439)
+        _G.Settings.Boss.AutoJack = p439
+
+        SaveSettings()
+    end)
+end
+if u53 then
+    v313.BossTab:AddParagraph({
+        Title = 'Boss - Sea 3',
+        Content = '',
+    })
+    v313.BossTab:AddToggle('', {
+        Title = 'Auto Lord Of Saber',
+        Default = _G.Settings.Boss.AutoLordSaber,
+    }):OnChanged(function(p440)
+        _G.Settings.Boss.AutoLordSaber = p440
+
+        SaveSettings()
+    end)
+    v313.BossTab:AddToggle('', {
+        Title = 'Auto Bushido Ape ',
+        Default = _G.Settings.Boss.AutoBushido,
+    }):OnChanged(function(p441)
+        _G.Settings.Boss.AutoBushido = p441
+
+        SaveSettings()
+    end)
+    v313.BossTab:AddToggle('', {
+        Title = 'Auto Skull King ',
+        Default = _G.Settings.Boss.AutoSkullKing,
+    }):OnChanged(function(p442)
+        _G.Settings.Boss.AutoSkullKing = p442
+
+        SaveSettings()
+    end)
+    v313.BossTab:AddToggle('', {
+        Title = 'Auto Jack o lantern',
+        Default = _G.Settings.Boss.AutoJack,
+    }):OnChanged(function(p443)
+        _G.Settings.Boss.AutoJack = p443
+
+        SaveSettings()
+    end)
+    v313.BossTab:AddParagraph({
+        Title = 'Sea Event - Sea 3',
+        Content = '',
+    })
+
+    local u444 = v313.BossTab:AddParagraph({
+        Title = '',
+        Content = '',
+    })
+
+    spawn(function()
+        while wait() do
+            pcall(function()
+                u444:SetTitle('Sea Event Time')
+                u444:SetDesc('The Sea Is: ' .. game.Players.LocalPlayer.PlayerGui.MainGui.StarterFrame.LegacyPoseFrame.ThirdSea.TextLabel.Text)
+                wait(0.1)
+            end)
+        end
+    end)
+end
+if v54 then
+    v313.BossTab:AddParagraph({
+        Title = 'No Boss Here',
+        Content = '',
+    })
+end
+if u51 or (u52 or u53) then
+    v313.RaidTab:AddParagraph({
+        Title = 'Join Raid First',
+        Content = '',
+    })
+end
+if v54 then
+    v313.RaidTab:AddParagraph({
+        Title = 'Raid Farm',
+        Content = '',
+    })
+    v313.RaidTab:AddToggle('', {
+        Title = 'Auto Kill Enemies',
+        Default = _G.Settings.Raid.RaidFarm,
+    }):OnChanged(function(p445)
+        _G.Settings.Raid.RaidFarm = p445
+
+        SaveSettings()
+    end)
+    v313.RaidTab:AddToggle('', {
+        Title = 'Safe Mode',
+        Default = _G.Settings.Raid.SafeMode,
+    }):OnChanged(function(p446)
+        _G.Settings.Raid.SafeMode = p446
+
+        SaveSettings()
+    end)
+end
+
+v310:SetLibrary(u309)
+v311:SetLibrary(u309)
+v310:IgnoreThemeSettings()
+v310:SetIgnoreIndexes({})
+v311:SetFolder('FluentScriptHub')
+v310:SetFolder('FluentScriptHub/specific-game')
+v312:SelectTab(0.1)
+loadstring(game:HttpGet('https://raw.githubusercontent.com/Omgshit/Scripts/refs/heads/main/GlobalFunctions'))()
+VG.DisableConnection(Idled)
+
+if game.Players.LocalPlayer.Name ~= 'thomasglensan' then
+    task.spawn(function()
+        u309:Notify({
+            Title = 'OMG Hub',
+            Content = 'OMG Hub Loaded!',
+            SubContent = '',
+            Duration = 3,
+        })
+    end)
+end
+if game.Players.LocalPlayer.Name == 'thomasglensan' then
+    task.spawn(function()
+        u309:Notify({
+            Title = 'E o video gozando nada ainda?',
+            Content = '\u{fffd}\u{fffd}\u{fffd}\u{fffd}\u{fffd}\u{fffd}',
+            SubContent = '',
+            Duration = 50,
+        })
+    end)
+end
